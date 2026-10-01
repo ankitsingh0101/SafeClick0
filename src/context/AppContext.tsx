@@ -1,7 +1,9 @@
 import { createContext, useContext, useState, useEffect, type ReactNode } from 'react';
-import { translations, type Language } from '@/lib/mockData';
+import { useTranslation } from 'react-i18next';
+import i18n from '@/lib/i18n';
 
 type TextSize = 'normal' | 'large' | 'xlarge';
+type Language = 'en' | 'hi';
 
 interface AppContextValue {
   theme: 'light' | 'dark';
@@ -10,7 +12,6 @@ interface AppContextValue {
   setLanguage: (lang: Language) => void;
   textSize: TextSize;
   setTextSize: (size: TextSize) => void;
-  t: (typeof translations)[Language];
 }
 
 const AppContext = createContext<AppContextValue | undefined>(undefined);
@@ -23,8 +24,11 @@ const textSizeClass: Record<TextSize, string> = {
 
 export function AppProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
-  const [language, setLanguage] = useState<Language>('en');
+  const [language, setLanguageState] = useState<Language>(() => {
+    return (localStorage.getItem('safeclick-lang') as Language) || 'en';
+  });
   const [textSize, setTextSize] = useState<TextSize>('normal');
+  const { i18n: i18nInstance } = useTranslation();
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', theme === 'dark');
@@ -35,20 +39,20 @@ export function AppProvider({ children }: { children: ReactNode }) {
     document.documentElement.classList.add(`text-scale-${textSize}`);
   }, [textSize]);
 
+  useEffect(() => {
+    document.documentElement.lang = language;
+  }, [language]);
+
   const toggleTheme = () => setTheme((p) => (p === 'light' ? 'dark' : 'light'));
 
+  const setLanguage = (lang: Language) => {
+    setLanguageState(lang);
+    localStorage.setItem('safeclick-lang', lang);
+    i18nInstance.changeLanguage(lang);
+  };
+
   return (
-    <AppContext.Provider
-      value={{
-        theme,
-        toggleTheme,
-        language,
-        setLanguage,
-        textSize,
-        setTextSize,
-        t: translations[language],
-      }}
-    >
+    <AppContext.Provider value={{ theme, toggleTheme, language, setLanguage, textSize, setTextSize }}>
       <div className={textSizeClass[textSize]}>{children}</div>
     </AppContext.Provider>
   );
@@ -59,3 +63,5 @@ export function useApp() {
   if (!ctx) throw new Error('useApp must be used within AppProvider');
   return ctx;
 }
+
+export { i18n };

@@ -5,6 +5,10 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    font-family: 'Inter', 'Noto Sans Devanagari', system-ui, sans-serif;
+  }
+  html[lang="hi"] {
+    font-family: 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
   }
   body {
     @apply bg-gray-50 text-gray-900 dark:bg-gray-950 dark:text-gray-100;
@@ -34,6 +38,9 @@
   .skeleton {
     @apply bg-gray-200 dark:bg-gray-800 rounded animate-pulse;
   }
+  .text-wrap-balance {
+    text-wrap: balance;
+  }
 }
 
 @keyframes slide-in {
@@ -62,6 +69,12 @@
 }
 .dark .recharts-text {
   fill: #9ca3af;
+}
+
+/* Hindi text wrapping: allow longer labels to wrap */
+html[lang="hi"] .recharts-text {
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 
 /* Custom scrollbar */

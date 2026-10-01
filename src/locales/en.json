@@ -1,0 +1,440 @@
+{
+  "app": {
+    "name": "SafeClick",
+    "tagline": "Digital Safety, Simplified",
+    "slogan": "Making Digital Safety Simple for Everyone"
+  },
+  "nav": {
+    "overview": "Overview",
+    "scamLibrary": "Scam Library",
+    "linkChecker": "Link Checker",
+    "learnQuizzes": "Learn & Quizzes",
+    "community": "Community Impact",
+    "settings": "Settings"
+  },
+  "topbar": {
+    "search": "Search...",
+    "toggleDark": "Toggle dark mode",
+    "changeLanguage": "Change language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "profileMenu": "Profile menu",
+    "dismiss": "Dismiss notification"
+  },
+  "banner": {
+    "beenScammed": "Been scammed? Call",
+    "helplineName": "(National Cyber Crime Helpline)",
+    "orReport": "or report at"
+  },
+  "common": {
+    "whatToDo": "What should I do?",
+    "closePanel": "Close panel",
+    "mainNav": "Main navigation",
+    "toastNotifications": "Toast notifications",
+    "category": "Category:",
+    "risk": "Risk:",
+    "all": "All",
+    "members": "Members",
+    "completion": "Completion",
+    "reports": "reports",
+    "lessons": "lessons"
+  },
+  "risk": {
+    "safe": "Safe",
+    "suspicious": "Suspicious",
+    "scam": "Scam"
+  },
+  "overview": {
+    "title": "Overview",
+    "subtitle": "Platform-wide metrics and scam intelligence at a glance",
+    "weeklyNewUsers": "Weekly New Users",
+    "weeklyNewUsersSub": "Growth over the last 8 weeks",
+    "topScamTypes": "Top Scam Types",
+    "topScamTypesSub": "Most reported scam categories",
+    "usersByGroup": "Users by Group",
+    "usersByGroupSub": "Distribution across beneficiary segments",
+    "recentScamReports": "Recent Scam Reports",
+    "recentScamReportsSub": "Latest community reports",
+    "tableDate": "Date",
+    "tableReporter": "Reporter",
+    "tableType": "Type",
+    "tableAmount": "Amount",
+    "tableRisk": "Risk"
+  },
+  "kpi": {
+    "totalUsers": {
+      "label": "Total Users",
+      "sublabel": "Registered learners"
+    },
+    "activeWeek": {
+      "label": "Active This Week",
+      "sublabel": "Unique logins (7d)"
+    },
+    "avgQuiz": {
+      "label": "Avg Quiz Score",
+      "sublabel": "+14% improvement"
+    },
+    "scamsReported": {
+      "label": "Scams Reported",
+      "sublabel": "Via platform"
+    },
+    "engagement": {
+      "label": "Content Engagement",
+      "sublabel": "Avg completion rate"
+    },
+    "platformCompletion": {
+      "label": "Platform Completion",
+      "sublabel": "50% milestone"
+    }
+  },
+  "scamLibrary": {
+    "title": "Scam Library",
+    "subtitle": "Browse, search and learn about common digital payment scams",
+    "searchPlaceholder": "Search scams by name or keyword...",
+    "searchAria": "Search scams",
+    "noResults": "No scams found",
+    "noResultsSub": "Try adjusting your search or filters",
+    "resultsFound": "{{count}} scam found",
+    "resultsFoundPlural": "{{count}} scams found",
+    "openingSteps": "Opening safety steps..."
+  },
+  "scams": {
+    "scam-01": {
+      "title": "Fake UPI Payment Request",
+      "description": "A fraudster sends a \"payment request\" instead of sending money, tricking you into approving a debit from your account.",
+      "steps": [
+        "Never approve a payment request from an unknown person.",
+        "Check whether money is coming IN or going OUT before entering your PIN.",
+        "Block the contact and report the number on the platform.",
+        "If money was debited, call 1930 immediately."
+      ]
+    },
+    "scam-02": {
+      "title": "Screen-Sharing OTP Theft",
+      "description": "Caller pretends to be from your bank and asks you to share an OTP or install a screen-sharing app to \"verify\" your account.",
+      "steps": [
+        "Never share your OTP with anyone — banks never ask for it.",
+        "Uninstall any screen-sharing app a stranger asked you to install.",
+        "Do not give remote access to your phone.",
+        "Report the caller's number and call your bank's official helpline."
+      ]
+    },
+    "scam-03": {
+      "title": "Fake KYC Update SMS",
+      "description": "SMS claims your bank account or wallet will be blocked unless you click a link and update KYC details immediately.",
+      "steps": [
+        "Do not click any link in the SMS.",
+        "Open your bank's official app or website directly instead.",
+        "Forward the SMS to 1909 to report as spam.",
+        "Delete the message and warn family members."
+      ]
+    },
+    "scam-04": {
+      "title": "Lottery Winner Scam",
+      "description": "You receive a call or message saying you won a lottery or prize and must pay a \"processing fee\" to claim it.",
+      "steps": [
+        "Remember: real lotteries never ask for fees upfront.",
+        "Do not share any personal or banking details.",
+        "Do not transfer any \"processing fee\" or \"tax\".",
+        "Report the number to 1930 and block it."
+      ]
+    },
+    "scam-05": {
+      "title": "Phishing Email Link",
+      "description": "Email looks like it is from your bank or a service, with a link that takes you to a fake login page designed to steal credentials.",
+      "steps": [
+        "Check the sender's email address carefully.",
+        "Do not click the link — type the official website address yourself.",
+        "Look for \"https\" and the correct domain in the address bar.",
+        "If you entered details, change your password immediately."
+      ]
+    },
+    "scam-06": {
+      "title": "Fake Customer Care Number",
+      "description": "Fake customer support numbers appear in search results or social media, asking for remote access or payment to \"fix\" a problem.",
+      "steps": [
+        "Only use customer care numbers from the official website or app.",
+        "Never pay for customer support — genuine support is free.",
+        "Do not install any app they suggest.",
+        "Report the fake number on the platform and to 1930."
+      ]
+    },
+    "scam-07": {
+      "title": "Suspicious WhatsApp Forward",
+      "description": "A forwarded message claims a free data offer or government scheme with a link that collects personal information.",
+      "steps": [
+        "Do not click links in forwarded messages.",
+        "Verify any scheme on the official government website.",
+        "Ask the sender where they got the information.",
+        "Report the message as spam in WhatsApp."
+      ]
+    },
+    "scam-08": {
+      "title": "QR Code Payment Scam",
+      "description": "A merchant or stranger asks you to scan a QR code to \"receive\" money, but scanning it actually deducts money from your account.",
+      "steps": [
+        "Remember: scanning a QR code never RECEIVES money — it only pays.",
+        "Always check the amount before entering your PIN.",
+        "Refuse to scan QR codes from unknown people.",
+        "If debited, call 1930 and file a complaint immediately."
+      ]
+    },
+    "scam-09": {
+      "title": "Investment Scheme Fraud",
+      "description": "WhatsApp or Telegram group promises high returns on small investments, but the app or website is fake and money disappears.",
+      "steps": [
+        "Be wary of guaranteed high returns — no genuine investment is risk-free.",
+        "Check if the investment platform is SEBI-registered.",
+        "Do not transfer money to unknown UPI IDs or accounts.",
+        "Report the group and any links to 1930."
+      ]
+    },
+    "scam-10": {
+      "title": "SIM Card Upgrade Fraud",
+      "description": "Caller says your SIM will be deactivated and asks you to reply to an SMS or share an OTP, enabling SIM swap fraud.",
+      "steps": [
+        "Do not share any OTP for SIM-related calls.",
+        "Contact your telecom operator directly via their official number.",
+        "Check if your phone suddenly loses signal — a sign of SIM swap.",
+        "Report the incident to your operator and 1930."
+      ]
+    },
+    "scam-11": {
+      "title": "Fake Delivery Notification",
+      "description": "SMS about a package delivery contains a link to a fake page asking for payment or personal details for \"redelivery\".",
+      "steps": [
+        "Do not click links in delivery SMS from unknown senders.",
+        "Track your order on the official shopping app or website.",
+        "Never pay extra for \"redelivery\" through a link.",
+        "Delete the SMS and report it as spam."
+      ]
+    },
+    "scam-12": {
+      "title": "Fake Refund Customer Care",
+      "description": "Caller claims to be from a shopping app offering a refund, then asks for OTP or UPI PIN to \"process\" the refund.",
+      "steps": [
+        "Refunds are automatic — no one needs your OTP or PIN.",
+        "Hang up and check your order status in the official app.",
+        "Never share UPI PIN or OTP for refunds.",
+        "Report the number on the platform and to 1930."
+      ]
+    }
+  },
+  "categories": {
+    "UPI Fraud": "UPI Fraud",
+    "OTP Scam": "OTP Scam",
+    "Fake KYC": "Fake KYC",
+    "Lottery/Prize": "Lottery/Prize",
+    "Phishing Link": "Phishing Link",
+    "Fake Customer Care": "Fake Customer Care"
+  },
+  "groups": {
+    "Senior Citizens": "Senior Citizens",
+    "Small Merchants": "Small Merchants",
+    "Digital Service Users": "Digital Service Users",
+    "Local Community": "Local Community"
+  },
+  "linkChecker": {
+    "title": "Link & Message Checker",
+    "subtitle": "Paste a suspicious link or message to check if it is safe",
+    "privacyNote": "Never share your OTP, PIN or password. We do not store what you paste.",
+    "inputLabel": "Paste a URL or message",
+    "placeholder": "e.g. http://bit.ly/free-recharge-offer or 'Your account will be blocked. Click here to verify KYC now!'",
+    "inputAria": "Link or message to check",
+    "check": "Check",
+    "checking": "Checking...",
+    "enterError": "Please enter a link or message to check",
+    "checkComplete": "Check complete",
+    "riskAssessment": "Risk Assessment",
+    "whyRating": "Why this rating?",
+    "recommendedActions": "Recommended actions",
+    "results": {
+      "safe": {
+        "reasons": [
+          "No known scam patterns detected.",
+          "No suspicious keywords or shortened links found."
+        ],
+        "actions": [
+          "This message appears safe.",
+          "Stay alert — scammers change tactics frequently."
+        ]
+      },
+      "suspicious": {
+        "reasons": [
+          "Contains shortened or unverified URL.",
+          "Uses urgent or promotional language.",
+          "Cannot verify the sender or destination."
+        ],
+        "actions": [
+          "Do NOT enter personal or banking details.",
+          "Verify the source through an official app or website.",
+          "If unsure, do not click — ask a family member for help."
+        ]
+      },
+      "scam": {
+        "reasons": [
+          "Multiple high-risk keywords detected (e.g. lottery, urgent, blocked account).",
+          "Pressure tactics designed to make you act without thinking.",
+          "Requests for personal or financial information."
+        ],
+        "actions": [
+          "Do NOT click any links in the message.",
+          "Do NOT share OTP, PIN, or personal details.",
+          "Block the sender and report to 1930.",
+          "Forward suspicious SMS to 1909 to report as spam."
+        ]
+      },
+      "empty": {
+        "actions": [
+          "Enter a link or message above to check it."
+        ]
+      },
+      "trustedSafe": {
+        "reasons": [
+          "Link uses a secure HTTPS connection.",
+          "Domain matches a known trusted source."
+        ],
+        "actions": [
+          "This link appears safe to open.",
+          "Always verify you are on the correct website before entering details."
+        ]
+      }
+    }
+  },
+  "learn": {
+    "title": "Learn & Quizzes",
+    "subtitle": "Training modules, quiz results and learning progress",
+    "quizScoresTitle": "Quiz Scores: Before vs After Training",
+    "quizScoresSub": "Average scores improve significantly after completing modules",
+    "beforeTraining": "Before Training",
+    "afterTraining": "After Training",
+    "quizResultsTitle": "Quiz Results",
+    "tableUser": "User",
+    "tableGroup": "Group",
+    "tableModule": "Module",
+    "tableBefore": "Before",
+    "tableAfter": "After",
+    "tableImprovement": "Improvement",
+    "moduleCompleted": "Module already completed!",
+    "moduleContinuing": "Continuing {{title}}...",
+    "reviewModule": "Review Module",
+    "startModule": "Start Module",
+    "continue": "Continue",
+    "progressAria": "{{title}} progress",
+    "modules": {
+      "mod-01": {
+        "title": "Digital Payments Safety",
+        "description": "Learn how to use UPI, QR codes, and wallets safely."
+      },
+      "mod-02": {
+        "title": "Spotting Phishing & Scams",
+        "description": "Identify fake messages, emails, and phishing links."
+      },
+      "mod-03": {
+        "title": "OTP & Password Security",
+        "description": "Protect your accounts with strong passwords and OTP hygiene."
+      },
+      "mod-04": {
+        "title": "Safe Online Shopping",
+        "description": "Shop online without falling for fake offers or refund scams."
+      },
+      "mod-05": {
+        "title": "Reporting Cybercrime",
+        "description": "How and where to report fraud — 1930, cybercrime.gov.in."
+      },
+      "mod-06": {
+        "title": "Social Media Safety",
+        "description": "Protect your privacy and avoid scams on WhatsApp and social apps."
+      }
+    },
+    "quizModules": {
+      "Digital Payments": "Digital Payments",
+      "Phishing & Scams": "Phishing & Scams",
+      "OTP Security": "OTP Security",
+      "Online Shopping": "Online Shopping",
+      "Reporting": "Reporting",
+      "Social Media": "Social Media"
+    }
+  },
+  "community": {
+    "title": "Community Impact",
+    "subtitle": "How SafeClick is helping communities stay safe online",
+    "feedbackTitle": "Community Feedback",
+    "topScamsTitle": "Top Reported Scams This Month",
+    "starsAria": "{{rating}} out of 5 stars",
+    "completionAria": "{{group}} completion rate",
+    "groups": {
+      "Senior Citizens": {
+        "description": "Special focus on OTP, UPI, and phone-call scams targeting older adults.",
+        "stat": "68% now recognize fake calls"
+      },
+      "Small Merchants": {
+        "description": "Training on QR code fraud, fake payment confirmations, and refund scams.",
+        "stat": "₹4.2L saved from QR scams"
+      },
+      "Digital Service Users": {
+        "description": "Awareness on phishing links, fake apps, and social media fraud.",
+        "stat": "1,200 phishing links reported"
+      },
+      "Local Community": {
+        "description": "Community-led awareness drives in neighbourhoods and local groups.",
+        "stat": "45 awareness drives held"
+      }
+    },
+    "feedback": {
+      "F1": "I now check every payment request carefully. This training saved me from a scam.",
+      "F2": "The phishing examples were very real. I learned to check links before clicking.",
+      "F3": "Good module on QR code fraud. Helped me train my shop staff too.",
+      "F4": "We held an awareness drive in our colony after completing the course.",
+      "F5": "The reporting module showed me how to use 1930. Very helpful.",
+      "F6": "My grandson helped me with the quizzes. I feel much more confident now."
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your profile, preferences and notifications",
+    "profile": "Profile",
+    "name": "Name",
+    "email": "Email",
+    "saveProfile": "Save Profile",
+    "language": "Language",
+    "textSize": "Text Size",
+    "textSizeDesc": "Choose a text size that is comfortable to read. This scales the entire interface.",
+    "notifications": "Notifications",
+    "textNormal": "Normal",
+    "textLarge": "Large",
+    "textXlarge": "Extra Large",
+    "profileSaved": "Profile saved successfully",
+    "languageUpdated": "Language updated",
+    "textSizeUpdated": "Text size updated",
+    "notificationUpdated": "Notification preference updated",
+    "notif": {
+      "scamAlerts": {
+        "label": "Scam Alerts",
+        "desc": "Get notified about new scam patterns in your area"
+      },
+      "weeklyProgress": {
+        "label": "Weekly Progress",
+        "desc": "Summary of your learning progress each week"
+      },
+      "newContent": {
+        "label": "New Content",
+        "desc": "When new modules or quizzes are added"
+      },
+      "communityUpdates": {
+        "label": "Community Updates",
+        "desc": "Local community awareness drives and events"
+      }
+    }
+  },
+  "sideSheet": {
+    "title": "What should I do?",
+    "stepsFor": "Steps for {{title}}",
+    "emergencyCall": "Emergency? Call 1930",
+    "helplineDesc": "National Cyber Crime Helpline — available 24/7"
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिन्दी"
+  }
+}

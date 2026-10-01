@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { TrendingUp, TrendingDown } from 'lucide-react';
 import * as Icons from 'lucide-react';
 import type { KpiData } from '@/lib/mockData';
@@ -10,10 +11,11 @@ const accentStyles = {
 };
 
 export default function KpiCard({ kpi }: { kpi: KpiData }) {
+  const { t } = useTranslation();
   const Icon = (Icons as unknown as Record<string, Icons.LucideIcon>)[kpi.icon] ?? Icons.Circle;
 
   return (
-    <div className="card p-5 hover:shadow-md transition-shadow animate-fade-up" role="region" aria-label={kpi.label}>
+    <div className="card p-5 hover:shadow-md transition-shadow animate-fade-up" role="region" aria-label={t(kpi.labelKey)}>
       <div className="flex items-start justify-between">
         <div className={`flex h-11 w-11 items-center justify-center rounded-xl ${accentStyles[kpi.accent]}`}>
           <Icon className="h-5 w-5" />
@@ -26,8 +28,8 @@ export default function KpiCard({ kpi }: { kpi: KpiData }) {
         )}
       </div>
       <p className="mt-4 text-3xl font-bold text-navy-800 dark:text-white">{kpi.value}</p>
-      <p className="mt-1 text-sm font-medium text-gray-700 dark:text-gray-300">{kpi.label}</p>
-      <p className="text-xs text-gray-400 dark:text-gray-500">{kpi.sublabel}</p>
+      <p className="mt-1 text-sm font-medium text-gray-700 dark:text-gray-300">{t(kpi.labelKey)}</p>
+      <p className="text-xs text-gray-400 dark:text-gray-500">{t(kpi.sublabelKey)}</p>
     </div>
   );
 }
