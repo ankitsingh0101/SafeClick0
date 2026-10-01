@@ -7,6 +7,7 @@ import ScamLibraryPage from '@/pages/ScamLibraryPage';
 import LinkCheckerPage from '@/pages/LinkCheckerPage';
 import LearnQuizzesPage from '@/pages/LearnQuizzesPage';
 import CommunityImpactPage from '@/pages/CommunityImpactPage';
+import CommunityEventsPage from '@/pages/CommunityEventsPage';
 import SettingsPage from '@/pages/SettingsPage';
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
               <Route path="/link-checker" element={<LinkCheckerPage />} />
               <Route path="/learn" element={<LearnQuizzesPage />} />
               <Route path="/community" element={<CommunityImpactPage />} />
+              <Route path="/community-events" element={<CommunityEventsPage />} />
               <Route path="/settings" element={<SettingsPage />} />
             </Route>
           </Routes>

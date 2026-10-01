@@ -436,5 +436,97 @@
   "languages": {
     "en": "English",
     "hi": "हिन्दी"
+  },
+  "events": {
+    "nav": "सामुदायिक इवेंट",
+    "title": "सामुदायिक इवेंट",
+    "subtitle": "स्थानीय जागरूकता सेशन में शामिल हों, साथ सीखें और अपने समुदाय को सुरक्षित रखें।",
+    "privacyNote": "हम कभी पेमेंट या OTP नहीं मांगते। आयोजक की जानकारी सिर्फ़ मंज़ूरी के बाद शेयर की जाती है।",
+    "upcomingTitle": "आने वाले जागरूकता इवेंट",
+    "upcomingSubtitle": "अपने पास का सेशन खोजें और सीट बुक करें।",
+    "filters": {
+      "city": "शहर",
+      "audience": "लक्षित समूह",
+      "language": "भाषा",
+      "allCities": "सभी शहर",
+      "allAudiences": "सभी समूह",
+      "allLanguages": "सभी भाषाएं"
+    },
+    "eventTitles": {
+      "safeUpi": "UPI सुरक्षित रखें: आसान गाइड",
+      "merchantShield": "मर्चेंट शील्ड: QR पेमेंट फ्रॉड से बचें",
+      "phishingSmart": "क्लिक करने से पहले सोचें",
+      "communitySafety": "सामुदायिक डिजिटल सुरक्षा बैठक",
+      "safeFestiveShopping": "त्योहारों में सुरक्षित ऑनलाइन शॉपिंग",
+      "digitalPayments": "आपके बिज़नेस के लिए डिजिटल पेमेंट"
+    },
+    "organisers": {
+      "puneDigital": "पुणे डिजिटल साथी",
+      "jaipurBazaar": "जयपुर बाज़ार एसोसिएशन",
+      "cyberCollective": "साइबर सेफ्टी कलेक्टिव",
+      "awarenessNetwork": "सेफ नेबरहुड नेटवर्क",
+      "chennaiCivic": "चेन्नई सिविक फ़ोरम",
+      "hyderabadConnect": "हैदराबाद डिजिटल कनेक्ट"
+    },
+    "audiences": {
+      "Senior Citizens": "वरिष्ठ नागरिक",
+      "Small Merchants": "छोटे व्यापारी",
+      "Digital Service Users": "डिजिटल सर्विस यूज़र",
+      "Local Community": "स्थानीय समुदाय"
+    },
+    "languages": {
+      "English": "English",
+      "Hindi": "हिन्दी",
+      "English & Hindi": "English और हिन्दी"
+    },
+    "date": "तारीख",
+    "city": "शहर",
+    "language": "भाषा",
+    "audience": "समूह",
+    "organiser": "आयोजक",
+    "seatsLeft": "{{count}} सीट बाकी",
+    "register": "रजिस्टर करें",
+    "report": "इस इवेंट की रिपोर्ट करें",
+    "noResults": "इन फ़िल्टर से कोई इवेंट नहीं मिला।",
+    "hostButton": "इवेंट होस्ट करें",
+    "hostTitle": "इवेंट होस्ट करें",
+    "hostSubtitle": "अपना प्लान भेजें, हमारी टीम उसे जांचेगी।",
+    "formTitle": "इवेंट का नाम",
+    "formDate": "तारीख",
+    "formCity": "शहर",
+    "formAudience": "लक्षित समूह",
+    "formLanguage": "भाषा",
+    "formDescription": "जानकारी",
+    "descriptionPlaceholder": "बताएं कि लोग क्या सीखेंगे...",
+    "submitForReview": "जांच के लिए भेजें",
+    "cancel": "रद्द करें",
+    "reviewSuccess": "आपका इवेंट जांच के लिए भेज दिया गया है।",
+    "registerTitle": "इस इवेंट में रजिस्टर करें",
+    "registerSubtitle": "नाम और मोबाइल नंबर से अपनी सीट बुक करें।",
+    "name": "नाम",
+    "mobile": "मोबाइल नंबर",
+    "confirmRegistration": "रजिस्ट्रेशन पक्का करें",
+    "registrationSuccess": "आपकी सीट बुक हो गई है।",
+    "volunteerTitle": "सेफ्टी वॉलंटियर बनें",
+    "volunteerSubtitle": "पड़ोसियों को सुरक्षित डिजिटल पेमेंट के आसान तरीके सिखाने में मदद करें।",
+    "languagesYouKnow": "आपको कौन-कौन सी भाषाएं आती हैं",
+    "howHelp": "आप कैसे मदद कर सकते हैं?",
+    "helpPlaceholder": "जैसे: UPI समझाना, बुज़ुर्गों की मदद, अनुवाद...",
+    "joinVolunteer": "वॉलंटियर बनें",
+    "volunteerSuccess": "सेफ्टी वॉलंटियर बनने के लिए धन्यवाद।",
+    "toolkitTitle": "इवेंट टूलकिट",
+    "toolkitSubtitle": "अगले जागरूकता सेशन के लिए तैयार सामग्री।",
+    "download": "डाउनलोड",
+    "toolkit": {
+      "slides": { "title": "जागरूकता स्लाइड्स", "description": "सामुदायिक सेशन के लिए आसान प्रेज़ेंटेशन।" },
+      "poster": { "title": "सेफ्टी पोस्टर", "description": "दुकान और घर में लगाने के लिए प्रिंट सामग्री।" },
+      "quiz": { "title": "छोटी सेफ्टी क्विज़", "description": "सीखी हुई बातों को जांचने के लिए छोटी क्विज़।" },
+      "scammed": { "title": "अगर आपके साथ घोटाला हो जाए", "description": "तुरंत उठाए जाने वाले कदमों की साफ़ जानकारी।" }
+    },
+    "pastTitle": "पिछले इवेंट",
+    "pastSubtitle": "समुदाय ने साथ मिलकर क्या सीखा।",
+    "attendees": "{{count}} लोग शामिल हुए",
+    "improvement": "औसत क्विज़ सुधार +{{count}}%",
+    "reported": "इवेंट रिपोर्ट मिल गई। हमारी टीम इसे जांचेगी।"
   }
 }

@@ -1,7 +1,7 @@
 import { NavLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import {
-  LayoutDashboard, BookOpen, Link2, GraduationCap, Users, Settings, ShieldCheck, X,
+  LayoutDashboard, BookOpen, Link2, GraduationCap, Users, CalendarDays, Settings, ShieldCheck, X,
 } from 'lucide-react';
 
 const navItems = [
@@ -10,6 +10,7 @@ const navItems = [
   { to: '/link-checker', key: 'nav.linkChecker', icon: Link2 },
   { to: '/learn', key: 'nav.learnQuizzes', icon: GraduationCap },
   { to: '/community', key: 'nav.community', icon: Users },
+  { to: '/community-events', key: 'events.nav', icon: CalendarDays },
   { to: '/settings', key: 'nav.settings', icon: Settings },
 ];
 

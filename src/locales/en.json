@@ -436,5 +436,97 @@
   "languages": {
     "en": "English",
     "hi": "हिन्दी"
+  },
+  "events": {
+    "nav": "Community Events",
+    "title": "Community Events",
+    "subtitle": "Join local awareness sessions, learn together and help your community stay safe.",
+    "privacyNote": "We never ask for payment or OTPs. Organiser contact details are shared only after approval.",
+    "upcomingTitle": "Upcoming awareness events",
+    "upcomingSubtitle": "Find a session near you and reserve your seat.",
+    "filters": {
+      "city": "City",
+      "audience": "Target audience",
+      "language": "Language",
+      "allCities": "All cities",
+      "allAudiences": "All audiences",
+      "allLanguages": "All languages"
+    },
+    "eventTitles": {
+      "safeUpi": "Use UPI Safely: A Friendly Guide",
+      "merchantShield": "Merchant Shield: Stop QR Payment Frauds",
+      "phishingSmart": "Think Before You Click",
+      "communitySafety": "Community Digital Safety Circle",
+      "safeFestiveShopping": "Safe Festive Shopping",
+      "digitalPayments": "Digital Payments for Your Business"
+    },
+    "organisers": {
+      "puneDigital": "Pune Digital Saathi",
+      "jaipurBazaar": "Jaipur Bazaar Association",
+      "cyberCollective": "Cyber Safety Collective",
+      "awarenessNetwork": "Safe Neighbourhood Network",
+      "chennaiCivic": "Chennai Civic Forum",
+      "hyderabadConnect": "Hyderabad Digital Connect"
+    },
+    "audiences": {
+      "Senior Citizens": "Senior Citizens",
+      "Small Merchants": "Small Merchants",
+      "Digital Service Users": "Digital Service Users",
+      "Local Community": "Local Community"
+    },
+    "languages": {
+      "English": "English",
+      "Hindi": "Hindi",
+      "English & Hindi": "English & Hindi"
+    },
+    "date": "Date",
+    "city": "City",
+    "language": "Language",
+    "audience": "Audience",
+    "organiser": "Organiser",
+    "seatsLeft": "{{count}} seats left",
+    "register": "Register",
+    "report": "Report this event",
+    "noResults": "No events match these filters.",
+    "hostButton": "Host an event",
+    "hostTitle": "Host an event",
+    "hostSubtitle": "Share your plan and our team will review it.",
+    "formTitle": "Event title",
+    "formDate": "Date",
+    "formCity": "City",
+    "formAudience": "Target audience",
+    "formLanguage": "Language",
+    "formDescription": "Description",
+    "descriptionPlaceholder": "Tell people what they will learn...",
+    "submitForReview": "Submit for review",
+    "cancel": "Cancel",
+    "reviewSuccess": "Your event is under review.",
+    "registerTitle": "Register for this event",
+    "registerSubtitle": "Save your seat with your name and mobile number.",
+    "name": "Name",
+    "mobile": "Mobile number",
+    "confirmRegistration": "Confirm registration",
+    "registrationSuccess": "Your seat has been reserved.",
+    "volunteerTitle": "Become a Safety Volunteer",
+    "volunteerSubtitle": "Help neighbours learn simple steps for safer digital payments.",
+    "languagesYouKnow": "Languages you know",
+    "howHelp": "How can you help?",
+    "helpPlaceholder": "For example: explain UPI, help seniors, translate...",
+    "joinVolunteer": "Join as a volunteer",
+    "volunteerSuccess": "Thanks for signing up as a Safety Volunteer.",
+    "toolkitTitle": "Event Toolkit",
+    "toolkitSubtitle": "Ready-to-use materials for your next awareness session.",
+    "download": "Download",
+    "toolkit": {
+      "slides": { "title": "Awareness Slides", "description": "A simple presentation for community sessions." },
+      "poster": { "title": "Safety Poster", "description": "Print-friendly reminders for shops and homes." },
+      "quiz": { "title": "Quick Safety Quiz", "description": "A short quiz to check what people learned." },
+      "scammed": { "title": "If you are scammed", "description": "A clear card with the first steps to take." }
+    },
+    "pastTitle": "Past events",
+    "pastSubtitle": "What communities learned together.",
+    "attendees": "{{count}} attendees",
+    "improvement": "+{{count}}% average quiz improvement",
+    "reported": "Event report received. Our team will review it."
   }
 }

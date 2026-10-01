@@ -109,6 +109,36 @@ export interface QuizScoreComparison {
   after: number;
 }
 
+export type EventAudience = 'Senior Citizens' | 'Small Merchants' | 'Digital Service Users' | 'Local Community';
+export type EventLanguage = 'English' | 'Hindi' | 'English & Hindi';
+
+export interface CommunityEvent {
+  id: string;
+  titleKey: string;
+  date: string;
+  city: string;
+  language: EventLanguage;
+  audience: EventAudience;
+  organiserKey: string;
+  seatsLeft: number;
+}
+
+export interface ToolkitItem {
+  id: string;
+  icon: string;
+  titleKey: string;
+  descriptionKey: string;
+}
+
+export interface PastCommunityEvent {
+  id: string;
+  titleKey: string;
+  date: string;
+  city: string;
+  attendees: number;
+  improvement: number;
+}
+
 // ── Overview KPIs ──────────────────────────────────────────────
 
 export const kpiData: KpiData[] = [
@@ -265,4 +295,26 @@ export const topScamsMonth: TopScamMonth[] = [
   { id: 'TM4', type: 'Lottery/Prize', reports: 198, trend: '-5%', trendUp: false },
   { id: 'TM5', type: 'Phishing Link', reports: 174, trend: '+3%', trendUp: true },
   { id: 'TM6', type: 'Fake Customer Care', reports: 105, trend: '-2%', trendUp: false },
+];
+
+export const communityEvents: CommunityEvent[] = [
+  { id: 'EV-01', titleKey: 'events.eventTitles.safeUpi', date: '2026-10-08', city: 'Pune', language: 'English & Hindi', audience: 'Senior Citizens', organiserKey: 'events.organisers.puneDigital', seatsLeft: 28 },
+  { id: 'EV-02', titleKey: 'events.eventTitles.merchantShield', date: '2026-10-12', city: 'Jaipur', language: 'Hindi', audience: 'Small Merchants', organiserKey: 'events.organisers.jaipurBazaar', seatsLeft: 14 },
+  { id: 'EV-03', titleKey: 'events.eventTitles.phishingSmart', date: '2026-10-18', city: 'Bengaluru', language: 'English', audience: 'Digital Service Users', organiserKey: 'events.organisers.cyberCollective', seatsLeft: 42 },
+  { id: 'EV-04', titleKey: 'events.eventTitles.communitySafety', date: '2026-10-23', city: 'Lucknow', language: 'Hindi', audience: 'Local Community', organiserKey: 'events.organisers.awarenessNetwork', seatsLeft: 19 },
+  { id: 'EV-05', titleKey: 'events.eventTitles.safeFestiveShopping', date: '2026-10-30', city: 'Chennai', language: 'English & Hindi', audience: 'Local Community', organiserKey: 'events.organisers.chennaiCivic', seatsLeft: 35 },
+  { id: 'EV-06', titleKey: 'events.eventTitles.digitalPayments', date: '2026-11-05', city: 'Hyderabad', language: 'English', audience: 'Small Merchants', organiserKey: 'events.organisers.hyderabadConnect', seatsLeft: 11 },
+];
+
+export const eventToolkit: ToolkitItem[] = [
+  { id: 'slides', icon: 'Presentation', titleKey: 'events.toolkit.slides.title', descriptionKey: 'events.toolkit.slides.description' },
+  { id: 'poster', icon: 'Image', titleKey: 'events.toolkit.poster.title', descriptionKey: 'events.toolkit.poster.description' },
+  { id: 'quiz', icon: 'ClipboardCheck', titleKey: 'events.toolkit.quiz.title', descriptionKey: 'events.toolkit.quiz.description' },
+  { id: 'scammed', icon: 'ShieldAlert', titleKey: 'events.toolkit.scammed.title', descriptionKey: 'events.toolkit.scammed.description' },
+];
+
+export const pastCommunityEvents: PastCommunityEvent[] = [
+  { id: 'PAST-01', titleKey: 'events.pastTitles.safeDigitalDiwali', date: '2026-09-12', city: 'Mumbai', attendees: 186, improvement: 32 },
+  { id: 'PAST-02', titleKey: 'events.pastTitles.shopSafe', date: '2026-08-28', city: 'Kolkata', attendees: 124, improvement: 27 },
+  { id: 'PAST-03', titleKey: 'events.pastTitles.familyCyberHour', date: '2026-08-15', city: 'Delhi', attendees: 241, improvement: 38 },
 ];
