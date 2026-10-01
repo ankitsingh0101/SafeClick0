@@ -1,9 +1,8 @@
 import { createContext, useContext, useState, useEffect, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
-import i18n from '@/lib/i18n';
+import i18n, { type Language } from '@/lib/i18n';
 
 type TextSize = 'normal' | 'large' | 'xlarge';
-type Language = 'en' | 'hi';
 
 interface AppContextValue {
   theme: 'light' | 'dark';

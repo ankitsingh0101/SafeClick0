@@ -23,4 +23,6 @@ i18n.use(initReactI18next).init({
   },
 });
 
+export type Language = 'en' | 'hi';
+
 export default i18n;
