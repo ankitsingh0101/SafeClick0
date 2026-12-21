@@ -1,8 +1,8 @@
-# SafeClick Threat Model (Draft v0.1)
+# SafeClick Threat Model (Draft v0.2)
 
 **Status:** Draft for review. Ratings are working estimates and must be validated with real examples and official sources (see "Validation plan").
 **Author:** Ankit Kumar Singh
-**Last updated:** Week 1, Day 1
+**Last updated:** Week 1, after first 3 field stories
 
 ---
 
@@ -63,12 +63,14 @@ It has two parts:
 | A9 | **Fake loan / investment / job offers** | Digital-service users, community | Promises of easy returns or jobs, then fees or fake apps | Money loss, data theft | Medium-High | Medium-High |
 | A10 | **Remote-access app scam** | Seniors, all users | Victim is told to install a screen-sharing app to "get help" | Full device and account access | Medium | High |
 | A11 | **Family / friend impersonation on WhatsApp** | Seniors, community | "I'm in trouble, send money" from a new or cloned number | Money loss | Medium | Medium-High |
+| A12 | **UPI cash-swap / "unknown money" trap (mule-account risk)** | Merchants, young UPI users, seniors | A stranger sends money into the victim's account (or pays by UPI and asks for cash back, including through Aadhaar-enabled withdrawal points). The money later turns out to be linked to a fraud complaint | The victim's account or digital banking can be put on hold or frozen, and the victim may lose access to their own money for a long time. Cash handed over is lost | Medium-High | High |
+| A13 | **Unsolicited message flood / "what is this message?" confusion** | Seniors | A stream of unrelated SMS and emails the user cannot understand. Some are harmless spam, some are phishing, and the user cannot tell which | Anxiety, dependence on family, risk of clicking the one dangerous message | High | Medium |
 
 > ⚠️ **Do not treat the likelihood column as fact.** Before publishing, check each row against a source such as RBI awareness material, CERT-In advisories or the National Cyber Crime Reporting Portal, and add the source link.
 
 ### Top priorities for v1
 
-Based on the table, SafeClick v1 should focus first on **A1, A2, A3, A4 and A5**: they are high likelihood, high damage, and can be explained in simple "if you see this, do this" steps.
+Based on the table and the first field stories, SafeClick v1 should focus first on **A1, A2, A3, A4, A5 and A12**: they are high likelihood, high damage, and can be explained in simple "if you see this, do this" steps. **A12 was added from real stories** and is easy to miss because the victim often does not realise they did anything wrong. **A13** shapes the design: seniors need help understanding a message, not only a Safe/Scam label.
 
 ---
 
@@ -115,8 +117,8 @@ Because SafeClick will accept input from the public, it can be abused too.
 
 ## 8. Validation plan (to complete this week)
 
-- [ ] Collect **10 real scam examples** (anonymised) from family, friends or shopkeepers.
-- [ ] Interview **3-5 people** from the target groups: "What scam messages or calls have you received? What did you do?"
+- [x] First **3 field stories** collected (relative, friend, local merchant). Added A12 and A13. Keep collecting toward **10 anonymised examples**.
+- [ ] Interview **3-5 people** in total from the target groups (3 done): "What scam messages or calls have you received? What did you do?"
 - [ ] Add an **official source link** for each attack A1-A11.
 - [ ] Adjust likelihood and impact ratings based on what you learn.
 - [ ] Mark any attack types missing from this list.
@@ -126,6 +128,8 @@ Because SafeClick will accept input from the public, it can be abused too.
 - Which two or three attack types do local seniors and shopkeepers actually see most?
 - Which channel matters most in our area: calls, SMS or WhatsApp?
 - Is voice input needed for the first pilot?
+- How common is the cash-for-UPI and Aadhaar-withdrawal trap (A12) among local merchants, and do they know account freezes can follow?
+- What exactly should a merchant or user do first when an account is put on hold, and which official page should we cite for it?
 
 ---
 
