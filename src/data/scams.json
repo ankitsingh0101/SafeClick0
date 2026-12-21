@@ -1,0 +1,187 @@
+{
+  "_format_version": "0.1",
+  "_notes": "DRAFT. Every entry needs an official source and a native-Hindi review before status can become 'reviewed'. Do not add real names, numbers or account details.",
+  "scams": [
+    {
+      "id": "s001",
+      "slug": "upi-cash-swap",
+      "threat_ref": "A12",
+      "category": "UPI fraud",
+      "risk": "high",
+      "targets": ["merchants", "seniors", "digital-service-users"],
+      "channels": ["in-person", "UPI"],
+      "title": {
+        "en": "A stranger asks you to take UPI money from another person and give cash",
+        "hi": "कोई कहे कि दूसरा आदमी UPI भेजेगा, आप मुझे कैश दे दो"
+      },
+      "summary": {
+        "en": "A stranger says they do not use UPI. They ask you to accept a payment from someone else and give them the same amount in cash. That payment may be stolen money. Later, your bank account can be put on hold and you lose the cash you handed over.",
+        "hi": "कोई अनजान आदमी कहता है कि वह UPI नहीं चलाता। वह कहता है कि कोई और आपको UPI से पैसे भेजेगा और आप उसे उतना ही कैश दे दें। वह पैसा ठगी का हो सकता है। बाद में आपका बैंक खाता होल्ड हो सकता है और दिया हुआ कैश भी डूब जाता है।"
+      },
+      "warning_signs": [
+        {
+          "en": "The person paying you is not the person taking the cash.",
+          "hi": "पैसे भेजने वाला और कैश लेने वाला अलग-अलग लोग हैं।"
+        },
+        {
+          "en": "The reason sounds simple: 'I do not use UPI.'",
+          "hi": "कारण सीधा लगता है: 'मैं UPI नहीं चलाता।'"
+        },
+        {
+          "en": "You are asked to hurry.",
+          "hi": "आपको जल्दी करने को कहा जा रहा है।"
+        }
+      ],
+      "what_to_do": [
+        {
+          "en": "Say no politely. Do not give cash for a UPI payment from a different person.",
+          "hi": "विनम्रता से मना करें। किसी दूसरे आदमी के UPI पैसे पर कैश न दें।"
+        },
+        {
+          "en": "Check the credit in your own bank app or SMS, not on someone else's phone screen.",
+          "hi": "पैसा अपने बैंक ऐप या SMS में देखें, किसी और के फ़ोन की स्क्रीन पर नहीं।"
+        },
+        {
+          "en": "If you are unsure, ask your bank before you hand over cash.",
+          "hi": "शक हो तो कैश देने से पहले अपने बैंक से पूछें।"
+        }
+      ],
+      "if_already_happened": [
+        {
+          "en": "Call 1930 and report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें और cybercrime.gov.in पर शिकायत करें।"
+        },
+        {
+          "en": "Visit your bank branch and ask for the reason for the hold in writing.",
+          "hi": "अपनी बैंक शाखा जाएं और होल का कारण लिखित में मांगें।"
+        },
+        {
+          "en": "Keep screenshots, SMS and receipts safe.",
+          "hi": "स्क्रीनशॉट, SMS और रसीदें संभालकर रखें।"
+        }
+      ],
+      "sources": [],
+      "evidence_note": "Based on a field story from a local merchant plus news and legal explainers. Official source still needed (RBI, I4C or NPCI).",
+      "status": "draft",
+      "last_reviewed": null
+    },
+    {
+      "id": "s002",
+      "slug": "otp-pin-request",
+      "threat_ref": "A1",
+      "category": "OTP scam",
+      "risk": "high",
+      "targets": ["seniors", "digital-service-users", "merchants"],
+      "channels": ["call", "SMS", "WhatsApp"],
+      "title": {
+        "en": "Someone asks for your OTP, PIN or password",
+        "hi": "कोई आपसे OTP, PIN या पासवर्ड मांगे"
+      },
+      "summary": {
+        "en": "A caller or message says it is from your bank or an office and asks for your OTP, PIN or password to 'fix a problem' or 'give a prize'. With these, a scammer can take money from your account.",
+        "hi": "कोई कॉल या मैसेज कहता है कि वह आपके बैंक या किसी दफ़्तर से है और 'समस्या ठीक करने' या 'इनाम देने' के लिए आपका OTP, PIN या पासवर्ड मांगता है। इनसे ठग आपके खाते से पैसे निकाल सकता है।"
+      },
+      "warning_signs": [
+        {
+          "en": "The caller says they are from the bank and sounds urgent.",
+          "hi": "कॉल करने वाला कहता है कि वह बैंक से है और बहुत जल्दी में है।"
+        },
+        {
+          "en": "You are told your account will be blocked if you do not act now.",
+          "hi": "कहा जाता है कि अभी नहीं किया तो खाता बंद हो जाएगा।"
+        },
+        {
+          "en": "They ask for a number you received by SMS.",
+          "hi": "वे SMS में आया हुआ नंबर बताने को कहते हैं।"
+        }
+      ],
+      "what_to_do": [
+        {
+          "en": "Never share your OTP, PIN or password with anyone.",
+          "hi": "अपना OTP, PIN या पासवर्ड किसी को न बताएं।"
+        },
+        {
+          "en": "Hang up. Call your bank on the number printed on your card or passbook.",
+          "hi": "कॉल काट दें। अपने कार्ड या पासबुक पर छपे नंबर पर बैंक को फ़ोन करें।"
+        },
+        {
+          "en": "Tell a family member if you feel pressured.",
+          "hi": "अगर दबाव लगे तो घर के किसी सदस्य को बताएं।"
+        }
+      ],
+      "if_already_happened": [
+        {
+          "en": "Call your bank at once to block the account or card.",
+          "hi": "तुरंत अपने बैंक को फ़ोन करके खाता या कार्ड ब्लॉक करवाएं।"
+        },
+        {
+          "en": "Call 1930 and report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें और cybercrime.gov.in पर शिकायत करें।"
+        }
+      ],
+      "sources": [],
+      "evidence_note": "Widely published advice. Official source still needed (RBI awareness material or your bank's page).",
+      "status": "draft",
+      "last_reviewed": null
+    },
+    {
+      "id": "s003",
+      "slug": "fake-kyc-link",
+      "threat_ref": "A2",
+      "category": "Fake KYC / phishing link",
+      "risk": "high",
+      "targets": ["seniors", "digital-service-users"],
+      "channels": ["SMS", "WhatsApp", "email"],
+      "title": {
+        "en": "A message says: update your KYC or your account will be blocked",
+        "hi": "मैसेज में लिखा है: KYC अपडेट करें वरना खाता बंद हो जाएगा"
+      },
+      "summary": {
+        "en": "You get an SMS or WhatsApp message with a link or a phone number. It says your KYC is expired. The link opens a fake page that steals your details, or the number connects you to a scammer.",
+        "hi": "आपको SMS या WhatsApp पर एक लिंक या फ़ोन नंबर वाला मैसेज आता है। उसमें लिखा होता है कि आपका KYC खत्म हो गया है। लिंक एक नकली पेज खोलता है जो आपकी जानकारी चुरा लेता है, या नंबर सीधा ठग से मिलाता है।"
+      },
+      "warning_signs": [
+        {
+          "en": "The message pushes you to click a link right now.",
+          "hi": "मैसेज आपको अभी लिंक पर क्लिक करने के लिए दबाव डालता है।"
+        },
+        {
+          "en": "The sender is an unknown mobile number, not your bank's official sender name.",
+          "hi": "भेजने वाला अनजान मोबाइल नंबर है, बैंक का आधिकारिक नाम नहीं।"
+        },
+        {
+          "en": "The link looks odd or has spelling mistakes.",
+          "hi": "लिंक अजीब दिखता है या उसमें स्पेलिंग की गलतियां हैं।"
+        }
+      ],
+      "what_to_do": [
+        {
+          "en": "Do not click the link and do not call the number in the message.",
+          "hi": "लिंक पर क्लिक न करें और मैसेज में दिए नंबर पर फ़ोन न करें।"
+        },
+        {
+          "en": "Open your bank's own app, or visit the branch, to check your KYC.",
+          "hi": "अपना KYC जांचने के लिए बैंक का अपना ऐप खोलें या शाखा में जाएं।"
+        },
+        {
+          "en": "Show the message to a trusted family member before you act.",
+          "hi": "कुछ करने से पहले मैसेज घर के किसी भरोसेमंद सदस्य को दिखाएं।"
+        }
+      ],
+      "if_already_happened": [
+        {
+          "en": "Call your bank at once and change your passwords.",
+          "hi": "तुरंत बैंक को फ़ोन करें और अपने पासवर्ड बदलें।"
+        },
+        {
+          "en": "Call 1930 and report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें और cybercrime.gov.in पर शिकायत करें।"
+        }
+      ],
+      "sources": [],
+      "evidence_note": "Common pattern. Official source still needed (RBI or CERT-In advisory).",
+      "status": "draft",
+      "last_reviewed": null
+    }
+  ]
+}
