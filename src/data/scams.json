@@ -1,27 +1,38 @@
 {
-  "_format_version": "0.1",
-  "_notes": "DRAFT. Every entry needs an official source and a native-Hindi review before status can become 'reviewed'. Do not add real names, numbers or account details.",
+  "_format_version": "0.2",
+  "_notes": "Entries were cross-checked against the RBI BE(A)WARE booklet text on 2026-12-22. Each step has a 'basis': 'rbi' (taken from the booklet, with page), 'safeclick' (our own tip) or another note. status 'source_checked' means checked against RBI; every entry still needs a native-Hindi review before it can become 'reviewed'. Do not add real names, numbers or account details.",
   "scams": [
     {
       "id": "s001",
       "slug": "upi-cash-swap",
       "threat_ref": "A12",
-      "category": "UPI fraud",
+      "category": "UPI fraud / money mule",
       "risk": "high",
-      "targets": ["merchants", "seniors", "digital-service-users"],
-      "channels": ["in-person", "UPI"],
+      "targets": [
+        "merchants",
+        "seniors",
+        "digital-service-users"
+      ],
+      "channels": [
+        "in-person",
+        "UPI"
+      ],
       "title": {
         "en": "A stranger asks you to take UPI money from another person and give cash",
         "hi": "कोई कहे कि दूसरा आदमी UPI भेजेगा, आप मुझे कैश दे दो"
       },
       "summary": {
-        "en": "A stranger says they do not use UPI. They ask you to accept a payment from someone else and give them the same amount in cash. That payment may be stolen money. Later, your bank account can be put on hold and you lose the cash you handed over.",
-        "hi": "कोई अनजान आदमी कहता है कि वह UPI नहीं चलाता। वह कहता है कि कोई और आपको UPI से पैसे भेजेगा और आप उसे उतना ही कैश दे दें। वह पैसा ठगी का हो सकता है। बाद में आपका बैंक खाता होल्ड हो सकता है और दिया हुआ कैश भी डूब जाता है।"
+        "en": "A stranger says they do not use UPI. They ask you to accept a payment from someone else and give them the same amount in cash. That payment may be stolen money. RBI warns that people used like this ('money mules') can face a police investigation. Field stories and news also report bank accounts being put on hold.",
+        "hi": "कोई अनजान आदमी कहता है कि वह UPI नहीं चलाता। वह कहता है कि कोई और आपके खाते में UPI से पैसे भेजेगा और आप उसे उतना ही कैश दे दें। वह पैसा ठगी का हो सकता है। RBI चेतावनी देता है कि ऐसे में आप 'मनी म्यूल' बन सकते हैं और पुलिस जांच में फंस सकते हैं। असली मामलों और खबरों में बैंक खाता होल्ड होने की बात भी सामने आई है।"
       },
       "warning_signs": [
         {
           "en": "The person paying you is not the person taking the cash.",
           "hi": "पैसे भेजने वाला और कैश लेने वाला अलग-अलग लोग हैं।"
+        },
+        {
+          "en": "You are asked to withdraw cash and hand it to someone.",
+          "hi": "आपसे कहा जाता है कि पैसे निकालकर किसी को नकद दे दें।"
         },
         {
           "en": "The reason sounds simple: 'I do not use UPI.'",
@@ -34,61 +45,96 @@
       ],
       "what_to_do": [
         {
-          "en": "Say no politely. Do not give cash for a UPI payment from a different person.",
-          "hi": "विनम्रता से मना करें। किसी दूसरे आदमी के UPI पैसे पर कैश न दें।"
+          "en": "Do not let anyone use your account to receive or transfer money for them, with or without a fee.",
+          "hi": "किसी को भी अपने खाते से पैसे लेने या भेजने न दें, चाहे फीस मिले या न मिले।",
+          "basis": "rbi",
+          "page": 16
+        },
+        {
+          "en": "Do not receive money from a stranger and then give it out as cash. If the source of the money is not genuine, you can land in serious trouble with the police.",
+          "hi": "किसी अनजान से पैसे लेकर उसे नकद न दें। अगर पैसे का स्रोत सही नहीं निकला तो आप पुलिस के सामने गंभीर मुसीबत में पड़ सकते हैं।",
+          "basis": "rbi",
+          "page": 16
+        },
+        {
+          "en": "Say no politely, even if the reason sounds simple.",
+          "hi": "विनम्रता से मना करें, चाहे कारण कितना भी सीधा लगे।",
+          "basis": "safeclick"
         },
         {
           "en": "Check the credit in your own bank app or SMS, not on someone else's phone screen.",
-          "hi": "पैसा अपने बैंक ऐप या SMS में देखें, किसी और के फ़ोन की स्क्रीन पर नहीं।"
-        },
-        {
-          "en": "If you are unsure, ask your bank before you hand over cash.",
-          "hi": "शक हो तो कैश देने से पहले अपने बैंक से पूछें।"
+          "hi": "पैसा अपने बैंक ऐप या SMS में देखें, किसी और के फ़ोन की स्क्रीन पर नहीं।",
+          "basis": "safeclick"
         }
       ],
       "if_already_happened": [
         {
-          "en": "Call 1930 and report at cybercrime.gov.in.",
-          "hi": "1930 पर कॉल करें और cybercrime.gov.in पर शिकायत करें।"
+          "en": "Call your bank at once on the official customer care number from its website. Ask them to block your card and stop debits from your account.",
+          "hi": "तुरंत बैंक की वेबसाइट पर दिए आधिकारिक कस्टमर केयर नंबर पर फ़ोन करें। कार्ड ब्लॉक करवाएं और खाते से पैसे कटना रुकवाएं।",
+          "basis": "rbi",
+          "page": 27
         },
         {
-          "en": "Visit your bank branch and ask for the reason for the hold in writing.",
-          "hi": "अपनी बैंक शाखा जाएं और होल का कारण लिखित में मांगें।"
+          "en": "Call 1930 or report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें।",
+          "basis": "rbi",
+          "page": 27
         },
         {
-          "en": "Keep screenshots, SMS and receipts safe.",
-          "hi": "स्क्रीनशॉट, SMS और रसीदें संभालकर रखें।"
+          "en": "If your account is put on hold, ask your bank for the reason in writing and keep screenshots, SMS and receipts.",
+          "hi": "अगर खाता होल्ड हो जाए तो बैंक से कारण लिखित में मांगें और स्क्रीनशॉट, SMS व रसीदें संभालकर रखें।",
+          "basis": "news-and-legal-explainer: official source still needed"
         }
       ],
-      "sources": [],
-      "evidence_note": "Based on a field story from a local merchant plus news and legal explainers. Official source still needed (RBI, I4C or NPCI).",
-      "status": "draft",
+      "sources": [
+        {
+          "name": "RBI, BE(A)WARE: A Booklet on Modus Operandi of Financial Frauds (7 Mar 2022), section 14 'Money mules'; 'Actions to be taken after occurrence of a fraud'",
+          "printed_pages": [
+            16,
+            27
+          ],
+          "url": "https://website.rbi.org.in/documents/87730/39016390/BEAWARE07032022.pdf",
+          "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
+          "accessed": "2026-12-22",
+          "check_status": "text checked against the PDF"
+        }
+      ],
+      "evidence_note": "RBI's Money mules section covers the cash-withdrawal-and-hand-over method and the police-investigation risk. RBI's booklet does not describe the bank-hold or the Aadhaar-withdrawal detail; those come from a field story and news explainers. Find an I4C or bank source for account holds.",
+      "status": "partly_source_checked",
       "last_reviewed": null
     },
     {
       "id": "s002",
       "slug": "otp-pin-request",
       "threat_ref": "A1",
-      "category": "OTP scam",
+      "category": "OTP scam / vishing",
       "risk": "high",
-      "targets": ["seniors", "digital-service-users", "merchants"],
-      "channels": ["call", "SMS", "WhatsApp"],
+      "targets": [
+        "seniors",
+        "digital-service-users",
+        "merchants"
+      ],
+      "channels": [
+        "call",
+        "SMS",
+        "WhatsApp"
+      ],
       "title": {
         "en": "Someone asks for your OTP, PIN or password",
         "hi": "कोई आपसे OTP, PIN या पासवर्ड मांगे"
       },
       "summary": {
-        "en": "A caller or message says it is from your bank or an office and asks for your OTP, PIN or password to 'fix a problem' or 'give a prize'. With these, a scammer can take money from your account.",
-        "hi": "कोई कॉल या मैसेज कहता है कि वह आपके बैंक या किसी दफ़्तर से है और 'समस्या ठीक करने' या 'इनाम देने' के लिए आपका OTP, PIN या पासवर्ड मांगता है। इनसे ठग आपके खाते से पैसे निकाल सकता है।"
+        "en": "A caller pretends to be from your bank, an insurance company or a government office. To make you trust them, they may quote your name or date of birth. Then they pressure you into sharing your OTP, PIN, CVV or password.",
+        "hi": "कोई कॉल करने वाला खुद को आपके बैंक, बीमा कंपनी या सरकारी दफ़्तर का बताता है। भरोसा जीतने के लिए वह आपका नाम या जन्मतिथि भी बता सकता है। फिर वह दबाव डालकर आपका OTP, PIN, CVV या पासवर्ड मांगता है।"
       },
       "warning_signs": [
         {
-          "en": "The caller says they are from the bank and sounds urgent.",
-          "hi": "कॉल करने वाला कहता है कि वह बैंक से है और बहुत जल्दी में है।"
+          "en": "The caller knows your name or date of birth and sounds official.",
+          "hi": "कॉल करने वाला आपका नाम या जन्मतिथि जानता है और सरकारी या बैंक वाले जैसा बोलता है।"
         },
         {
-          "en": "You are told your account will be blocked if you do not act now.",
-          "hi": "कहा जाता है कि अभी नहीं किया तो खाता बंद हो जाएगा।"
+          "en": "There is an urgent reason: 'block an unauthorised transaction', 'pay a penalty', 'special discount'.",
+          "hi": "जल्दी का कारण बताया जाता है: 'गलत ट्रांज़ैक्शन रोकना है', 'जुर्माना भरना है', 'खास छूट है'।"
         },
         {
           "en": "They ask for a number you received by SMS.",
@@ -97,31 +143,65 @@
       ],
       "what_to_do": [
         {
-          "en": "Never share your OTP, PIN or password with anyone.",
-          "hi": "अपना OTP, PIN या पासवर्ड किसी को न बताएं।"
+          "en": "Banks, financial institutions, RBI and any genuine office never ask for your username, password, card details, CVV or OTP.",
+          "hi": "बैंक, वित्तीय संस्थाएं, RBI या कोई भी असली दफ़्तर आपसे यूज़रनेम, पासवर्ड, कार्ड की जानकारी, CVV या OTP कभी नहीं मांगता।",
+          "basis": "rbi",
+          "page": 4
         },
         {
-          "en": "Hang up. Call your bank on the number printed on your card or passbook.",
-          "hi": "कॉल काट दें। अपने कार्ड या पासबुक पर छपे नंबर पर बैंक को फ़ोन करें।"
+          "en": "Never share these with anyone, not even family members or friends.",
+          "hi": "ये बातें किसी को न बताएं, घर वालों और दोस्तों को भी नहीं।",
+          "basis": "rbi",
+          "page": 4
         },
         {
-          "en": "Tell a family member if you feel pressured.",
-          "hi": "अगर दबाव लगे तो घर के किसी सदस्य को बताएं।"
+          "en": "Hang up. If you need your bank, use the customer care number from its official website.",
+          "hi": "कॉल काट दें। बैंक से बात करनी हो तो उसकी आधिकारिक वेबसाइट पर दिया कस्टमर केयर नंबर इस्तेमाल करें।",
+          "basis": "rbi",
+          "page": 10
+        },
+        {
+          "en": "Check your SMS and email so that no OTP arrives that you did not ask for.",
+          "hi": "अपने SMS और ईमेल देखते रहें कि कोई ऐसा OTP तो नहीं आया जो आपने मंगाया नहीं।",
+          "basis": "rbi",
+          "page": 20
+        },
+        {
+          "en": "If you feel pressured, tell a family member about the call. Do not tell them the OTP.",
+          "hi": "दबाव लगे तो घर के किसी सदस्य को कॉल के बारे में बताएं, पर OTP उन्हें भी न बताएं।",
+          "basis": "safeclick"
         }
       ],
       "if_already_happened": [
         {
-          "en": "Call your bank at once to block the account or card.",
-          "hi": "तुरंत अपने बैंक को फ़ोन करके खाता या कार्ड ब्लॉक करवाएं।"
+          "en": "Call your bank at once on the official customer care number from its website. Ask them to block your card and stop debits from your account.",
+          "hi": "तुरंत बैंक की वेबसाइट पर दिए आधिकारिक कस्टमर केयर नंबर पर फ़ोन करें। कार्ड ब्लॉक करवाएं और खाते से पैसे कटना रुकवाएं।",
+          "basis": "rbi",
+          "page": 27
         },
         {
-          "en": "Call 1930 and report at cybercrime.gov.in.",
-          "hi": "1930 पर कॉल करें और cybercrime.gov.in पर शिकायत करें।"
+          "en": "Call 1930 or report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें।",
+          "basis": "rbi",
+          "page": 27
         }
       ],
-      "sources": [],
-      "evidence_note": "Widely published advice. Official source still needed (RBI awareness material or your bank's page).",
-      "status": "draft",
+      "sources": [
+        {
+          "name": "RBI, BE(A)WARE: A Booklet on Modus Operandi of Financial Frauds (7 Mar 2022), section 2 'Vishing calls'; Part B section 3 'OTP based frauds'",
+          "printed_pages": [
+            4,
+            20,
+            27
+          ],
+          "url": "https://website.rbi.org.in/documents/87730/39016390/BEAWARE07032022.pdf",
+          "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
+          "accessed": "2026-12-22",
+          "check_status": "text checked against the PDF"
+        }
+      ],
+      "evidence_note": "Steps match the RBI booklet. The family-member tip is SafeClick's own addition.",
+      "status": "source_checked",
       "last_reviewed": null
     },
     {
@@ -130,15 +210,22 @@
       "threat_ref": "A2",
       "category": "Fake KYC / phishing link",
       "risk": "high",
-      "targets": ["seniors", "digital-service-users"],
-      "channels": ["SMS", "WhatsApp", "email"],
+      "targets": [
+        "seniors",
+        "digital-service-users"
+      ],
+      "channels": [
+        "SMS",
+        "WhatsApp",
+        "email"
+      ],
       "title": {
         "en": "A message says: update your KYC or your account will be blocked",
         "hi": "मैसेज में लिखा है: KYC अपडेट करें वरना खाता बंद हो जाएगा"
       },
       "summary": {
-        "en": "You get an SMS or WhatsApp message with a link or a phone number. It says your KYC is expired. The link opens a fake page that steals your details, or the number connects you to a scammer.",
-        "hi": "आपको SMS या WhatsApp पर एक लिंक या फ़ोन नंबर वाला मैसेज आता है। उसमें लिखा होता है कि आपका KYC खत्म हो गया है। लिंक एक नकली पेज खोलता है जो आपकी जानकारी चुरा लेता है, या नंबर सीधा ठग से मिलाता है।"
+        "en": "You get an SMS, email or WhatsApp message with a link or phone number. The link opens a fake website that looks like your bank. If you enter your PIN, OTP or password there, the fraudsters capture it.",
+        "hi": "आपको SMS, ईमेल या WhatsApp पर लिंक या फ़ोन नंबर वाला मैसेज आता है। लिंक एक नकली वेबसाइट खोलता है जो आपके बैंक जैसी दिखती है। वहां PIN, OTP या पासवर्ड डालते ही ठग उसे पकड़ लेते हैं।"
       },
       "warning_signs": [
         {
@@ -146,41 +233,718 @@
           "hi": "मैसेज आपको अभी लिंक पर क्लिक करने के लिए दबाव डालता है।"
         },
         {
-          "en": "The sender is an unknown mobile number, not your bank's official sender name.",
-          "hi": "भेजने वाला अनजान मोबाइल नंबर है, बैंक का आधिकारिक नाम नहीं।"
+          "en": "The sender is an unknown number or address.",
+          "hi": "भेजने वाला अनजान नंबर या पता है।"
         },
         {
-          "en": "The link looks odd or has spelling mistakes.",
-          "hi": "लिंक अजीब दिखता है या उसमें स्पेलिंग की गलतियां हैं।"
+          "en": "The web address looks odd or has spelling mistakes.",
+          "hi": "वेबसाइट का पता अजीब दिखता है या उसमें स्पेलिंग की गलतियां हैं।"
         }
       ],
       "what_to_do": [
         {
-          "en": "Do not click the link and do not call the number in the message.",
-          "hi": "लिंक पर क्लिक न करें और मैसेज में दिए नंबर पर फ़ोन न करें।"
+          "en": "Do not click unknown or unverified links. Delete such SMS and emails from unknown senders.",
+          "hi": "अनजान या बिना जांचे लिंक पर क्लिक न करें। अनजान लोगों के ऐसे SMS और ईमेल डिलीट कर दें।",
+          "basis": "rbi",
+          "page": 3
         },
         {
-          "en": "Open your bank's own app, or visit the branch, to check your KYC.",
-          "hi": "अपना KYC जांचने के लिए बैंक का अपना ऐप खोलें या शाखा में जाएं।"
+          "en": "Never click links in SMS or email, and never reply to such messages.",
+          "hi": "SMS या ईमेल में आए लिंक पर क्लिक न करें और ऐसे मैसेज का जवाब न दें।",
+          "basis": "rbi",
+          "page": 19
+        },
+        {
+          "en": "Go to your bank's official website or visit the branch to check anything about your account.",
+          "hi": "अपने खाते की कोई भी बात जांचने के लिए बैंक की आधिकारिक वेबसाइट देखें या शाखा में जाएं।",
+          "basis": "rbi",
+          "page": 20
+        },
+        {
+          "en": "Check web addresses for spelling mistakes. If you suspect fraud, inform the police.",
+          "hi": "वेबसाइट के पते में स्पेलिंग की गलती देखें। शक हो तो पुलिस को बताएं।",
+          "basis": "rbi",
+          "page": 3
         },
         {
           "en": "Show the message to a trusted family member before you act.",
-          "hi": "कुछ करने से पहले मैसेज घर के किसी भरोसेमंद सदस्य को दिखाएं।"
+          "hi": "कुछ करने से पहले मैसेज घर के किसी भरोसेमंद सदस्य को दिखाएं।",
+          "basis": "safeclick"
         }
       ],
       "if_already_happened": [
         {
-          "en": "Call your bank at once and change your passwords.",
-          "hi": "तुरंत बैंक को फ़ोन करें और अपने पासवर्ड बदलें।"
+          "en": "Call your bank at once on the official customer care number from its website. Ask them to block your card and stop debits from your account.",
+          "hi": "तुरंत बैंक की वेबसाइट पर दिए आधिकारिक कस्टमर केयर नंबर पर फ़ोन करें। कार्ड ब्लॉक करवाएं और खाते से पैसे कटना रुकवाएं।",
+          "basis": "rbi",
+          "page": 27
         },
         {
-          "en": "Call 1930 and report at cybercrime.gov.in.",
-          "hi": "1930 पर कॉल करें और cybercrime.gov.in पर शिकायत करें।"
+          "en": "Call 1930 or report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें।",
+          "basis": "rbi",
+          "page": 27
         }
       ],
-      "sources": [],
-      "evidence_note": "Common pattern. Official source still needed (RBI or CERT-In advisory).",
-      "status": "draft",
+      "sources": [
+        {
+          "name": "RBI, BE(A)WARE: A Booklet on Modus Operandi of Financial Frauds (7 Mar 2022), section 1 'Phishing links'; Part B section 2; Part B section 3",
+          "printed_pages": [
+            3,
+            19,
+            20,
+            27
+          ],
+          "url": "https://website.rbi.org.in/documents/87730/39016390/BEAWARE07032022.pdf",
+          "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
+          "accessed": "2026-12-22",
+          "check_status": "text checked against the PDF"
+        }
+      ],
+      "evidence_note": "Steps match the RBI booklet. The family-member tip is SafeClick's own addition and answers a field story from a senior.",
+      "status": "source_checked",
+      "last_reviewed": null
+    },
+    {
+      "id": "s004",
+      "slug": "request-money-qr-pin",
+      "threat_ref": "A5",
+      "category": "UPI fraud",
+      "risk": "high",
+      "targets": [
+        "merchants",
+        "digital-service-users",
+        "seniors"
+      ],
+      "channels": [
+        "UPI app",
+        "QR code",
+        "online selling sites"
+      ],
+      "title": {
+        "en": "Someone asks you to enter your PIN or scan a QR code to receive money",
+        "hi": "कोई कहे कि पैसे पाने के लिए PIN डालें या QR कोड स्कैन करें"
+      },
+      "summary": {
+        "en": "A fraudster, often a 'buyer' on an online selling site, sends a 'request money' message or a QR code and says you must approve it to get paid. Approving it sends your money out instead of bringing money in.",
+        "hi": "ठग, अक्सर किसी ऑनलाइन बिक्री साइट पर 'खरीदार' बनकर, 'पैसे मांगने' का रिक्वेस्ट या QR कोड भेजता है और कहता है कि पैसे पाने के लिए इसे मंज़ूर करें। मंज़ूर करने पर पैसे आपके खाते में आते नहीं, बल्कि आपके खाते से निकल जाते हैं।"
+      },
+      "warning_signs": [
+        {
+          "en": "A 'buyer' wants to pay through a request that you must approve.",
+          "hi": "कोई 'खरीदार' कहता है कि आप उसका रिक्वेस्ट मंज़ूर करें, तब पैसे मिलेंगे।"
+        },
+        {
+          "en": "You are asked to scan a QR code to get money.",
+          "hi": "पैसे पाने के लिए QR कोड स्कैन करने को कहा जाता है।"
+        },
+        {
+          "en": "The app asks for your UPI PIN.",
+          "hi": "ऐप आपसे UPI PIN मांगता है।"
+        }
+      ],
+      "what_to_do": [
+        {
+          "en": "You never need to enter a PIN or password to receive money.",
+          "hi": "पैसे पाने के लिए कभी PIN या पासवर्ड डालने की ज़रूरत नहीं होती।",
+          "basis": "rbi",
+          "page": 5
+        },
+        {
+          "en": "If an app asks for your PIN to complete a transaction, you are sending money, not receiving it.",
+          "hi": "अगर ऐप लेन-देन पूरा करने के लिए PIN मांगे, तो इसका मतलब है आप पैसे भेज रहे हैं, पा नहीं रहे।",
+          "basis": "rbi",
+          "page": 5
+        },
+        {
+          "en": "Never scan a QR code to receive money.",
+          "hi": "पैसे पाने के लिए कभी QR कोड स्कैन न करें।",
+          "basis": "rbi",
+          "page": 11
+        }
+      ],
+      "if_already_happened": [
+        {
+          "en": "Call your bank at once on the official customer care number from its website. Ask them to block your card and stop debits from your account.",
+          "hi": "तुरंत बैंक की वेबसाइट पर दिए आधिकारिक कस्टमर केयर नंबर पर फ़ोन करें। कार्ड ब्लॉक करवाएं और खाते से पैसे कटना रुकवाएं।",
+          "basis": "rbi",
+          "page": 27
+        },
+        {
+          "en": "Call 1930 or report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें।",
+          "basis": "rbi",
+          "page": 27
+        }
+      ],
+      "sources": [
+        {
+          "name": "RBI, BE(A)WARE: A Booklet on Modus Operandi of Financial Frauds (7 Mar 2022), section 3 'Frauds using online sales platforms'; section 9 'Scam through QR code scan'",
+          "printed_pages": [
+            5,
+            11,
+            27
+          ],
+          "url": "https://website.rbi.org.in/documents/87730/39016390/BEAWARE07032022.pdf",
+          "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
+          "accessed": "2026-12-22",
+          "check_status": "text checked against the PDF"
+        }
+      ],
+      "evidence_note": "Matches the RBI booklet.",
+      "status": "source_checked",
+      "last_reviewed": null
+    },
+    {
+      "id": "s005",
+      "slug": "fake-customer-care-number",
+      "threat_ref": "A4",
+      "category": "Fake customer care",
+      "risk": "high",
+      "targets": [
+        "seniors",
+        "digital-service-users",
+        "merchants"
+      ],
+      "channels": [
+        "web search",
+        "call"
+      ],
+      "title": {
+        "en": "You searched for your bank's helpline and called the number you found",
+        "hi": "आपने बैंक का हेल्पलाइन नंबर इंटरनेट पर खोजा और मिले नंबर पर फ़ोन किया"
+      },
+      "summary": {
+        "en": "Fraudsters make their own phone numbers appear in search results as the customer care number of a bank, an insurance company or an Aadhaar centre. When you call, they ask for your card details 'for verification'.",
+        "hi": "ठग अपने फ़ोन नंबर इंटरनेट की खोज में बैंक, बीमा कंपनी या आधार केंद्र के कस्टमर केयर नंबर की तरह दिखा देते हैं। आप फ़ोन करते हैं तो वे 'जांच के लिए' आपके कार्ड की जानकारी मांगते हैं।"
+      },
+      "warning_signs": [
+        {
+          "en": "The number came from a search result, not from the official website.",
+          "hi": "नंबर इंटरनेट की खोज से मिला है, आधिकारिक वेबसाइट से नहीं।"
+        },
+        {
+          "en": "The 'customer care' number is an ordinary mobile number.",
+          "hi": "'कस्टमर केयर' का नंबर आम मोबाइल नंबर है।"
+        },
+        {
+          "en": "They ask for your card details to verify you.",
+          "hi": "वे जांच के नाम पर कार्ड की जानकारी मांगते हैं।"
+        }
+      ],
+      "what_to_do": [
+        {
+          "en": "Take customer care numbers only from the official website of the bank or company.",
+          "hi": "कस्टमर केयर नंबर सिर्फ़ बैंक या कंपनी की आधिकारिक वेबसाइट से लें।",
+          "basis": "rbi",
+          "page": 10
+        },
+        {
+          "en": "Do not call numbers shown directly on the search results page. Fraudsters often disguise theirs.",
+          "hi": "खोज के नतीजों में सीधे दिखे नंबर पर फ़ोन न करें। ठग अक्सर अपना नंबर असली जैसा बनाकर डालते हैं।",
+          "basis": "rbi",
+          "page": 10
+        },
+        {
+          "en": "Customer care numbers are never in the form of mobile numbers.",
+          "hi": "कस्टमर केयर नंबर कभी मोबाइल नंबर जैसे नहीं होते।",
+          "basis": "rbi",
+          "page": 10
+        }
+      ],
+      "if_already_happened": [
+        {
+          "en": "Call your bank at once on the official customer care number from its website. Ask them to block your card and stop debits from your account.",
+          "hi": "तुरंत बैंक की वेबसाइट पर दिए आधिकारिक कस्टमर केयर नंबर पर फ़ोन करें। कार्ड ब्लॉक करवाएं और खाते से पैसे कटना रुकवाएं।",
+          "basis": "rbi",
+          "page": 27
+        },
+        {
+          "en": "Call 1930 or report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें।",
+          "basis": "rbi",
+          "page": 27
+        }
+      ],
+      "sources": [
+        {
+          "name": "RBI, BE(A)WARE: A Booklet on Modus Operandi of Financial Frauds (7 Mar 2022), section 8 'Frauds by compromising credentials through search engines'",
+          "printed_pages": [
+            10,
+            27
+          ],
+          "url": "https://website.rbi.org.in/documents/87730/39016390/BEAWARE07032022.pdf",
+          "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
+          "accessed": "2026-12-22",
+          "check_status": "text checked against the PDF"
+        }
+      ],
+      "evidence_note": "Matches the RBI booklet.",
+      "status": "source_checked",
+      "last_reviewed": null
+    },
+    {
+      "id": "s006",
+      "slug": "screen-sharing-app",
+      "threat_ref": "A10",
+      "category": "Remote access scam",
+      "risk": "high",
+      "targets": [
+        "seniors",
+        "digital-service-users"
+      ],
+      "channels": [
+        "call",
+        "SMS",
+        "WhatsApp"
+      ],
+      "title": {
+        "en": "A 'helper' asks you to install a screen-sharing app",
+        "hi": "कोई 'मदद करने वाला' कहे कि स्क्रीन-शेयरिंग ऐप इंस्टॉल करें"
+      },
+      "summary": {
+        "en": "A caller tricks you into installing a screen-sharing app. Using it, they can watch and control your phone or laptop, see your banking details and make payments from your accounts.",
+        "hi": "कोई फ़ोन करने वाला आपको स्क्रीन-शेयरिंग ऐप इंस्टॉल करने के लिए बहका देता है। इससे वह आपका फ़ोन या लैपटॉप देख और चला सकता है, बैंकिंग की जानकारी देख सकता है और आपके खातों से पेमेंट कर सकता है।"
+      },
+      "warning_signs": [
+        {
+          "en": "Someone you do not know tells you to install an app to 'fix' a problem.",
+          "hi": "कोई अनजान आदमी किसी 'समस्या ठीक करने' के लिए ऐप इंस्टॉल करने को कहता है।"
+        },
+        {
+          "en": "The person calls from a personal mobile number.",
+          "hi": "कॉल उसके निजी मोबाइल नंबर से आ रही है।"
+        },
+        {
+          "en": "You are asked to keep your payment apps open.",
+          "hi": "आपसे पेमेंट ऐप खुले रखने को कहा जाता है।"
+        }
+      ],
+      "what_to_do": [
+        {
+          "en": "Never install an app because an unknown person asked or guided you to.",
+          "hi": "किसी अनजान आदमी के कहने या बताने पर कोई ऐप इंस्टॉल न करें।",
+          "basis": "rbi",
+          "page": 6
+        },
+        {
+          "en": "Install such an app only if the company's official toll-free number, from its official website, advises it. Do not install it if an executive contacts you from a personal number.",
+          "hi": "ऐसा ऐप तभी इंस्टॉल करें जब कंपनी की आधिकारिक वेबसाइट पर दिए टोल-फ्री नंबर से ऐसा कहा जाए। कोई कर्मचारी अपने निजी नंबर से कहे तो न करें।",
+          "basis": "rbi",
+          "page": 8
+        },
+        {
+          "en": "If you must install one, log out of all payment apps first, and remove the app as soon as the work is done.",
+          "hi": "अगर इंस्टॉल करना ही पड़े तो पहले सभी पेमेंट ऐप से लॉग आउट करें, और काम पूरा होते ही ऐप हटा दें।",
+          "basis": "rbi",
+          "page": 8
+        }
+      ],
+      "if_already_happened": [
+        {
+          "en": "Call your bank at once on the official customer care number from its website. Ask them to block your card and stop debits from your account.",
+          "hi": "तुरंत बैंक की वेबसाइट पर दिए आधिकारिक कस्टमर केयर नंबर पर फ़ोन करें। कार्ड ब्लॉक करवाएं और खाते से पैसे कटना रुकवाएं।",
+          "basis": "rbi",
+          "page": 27
+        },
+        {
+          "en": "Call 1930 or report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें।",
+          "basis": "rbi",
+          "page": 27
+        },
+        {
+          "en": "Remove the app. RBI also suggests a factory reset of the phone if the fraud came from a data leak on it.",
+          "hi": "ऐप हटा दें। RBI यह भी कहता है कि अगर धोखाधड़ी फ़ोन के डेटा लीक से हुई हो तो फ़ोन को फ़ैक्टरी रीसेट करें।",
+          "basis": "rbi",
+          "page": 27
+        }
+      ],
+      "sources": [
+        {
+          "name": "RBI, BE(A)WARE: A Booklet on Modus Operandi of Financial Frauds (7 Mar 2022), section 6 'Frauds using screen sharing app / Remote access'; section 4 'unknown / unverified mobile apps'",
+          "printed_pages": [
+            6,
+            8,
+            27
+          ],
+          "url": "https://website.rbi.org.in/documents/87730/39016390/BEAWARE07032022.pdf",
+          "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
+          "accessed": "2026-12-22",
+          "check_status": "text checked against the PDF"
+        }
+      ],
+      "evidence_note": "Matches the RBI booklet.",
+      "status": "source_checked",
+      "last_reviewed": null
+    },
+    {
+      "id": "s007",
+      "slug": "lottery-prize",
+      "threat_ref": "A7",
+      "category": "Lottery / prize scam",
+      "risk": "medium",
+      "targets": [
+        "seniors",
+        "digital-service-users",
+        "local-community"
+      ],
+      "channels": [
+        "email",
+        "call",
+        "SMS"
+      ],
+      "title": {
+        "en": "You are told you won a lottery or prize, but you must pay a fee first",
+        "hi": "आपसे कहा जाए कि आपने लॉटरी या इनाम जीता है, पर पहले फ़ीस भरनी होगी"
+      },
+      "summary": {
+        "en": "A message or call says you won a huge prize. To get it, you must enter bank or card details on a website, or pay a tax, shipping or handling fee. The fee looks small compared to the prize, so people pay. Some fraudsters even pretend to be from the RBI.",
+        "hi": "कोई मैसेज या कॉल कहता है कि आपने बहुत बड़ा इनाम जीता है। इनाम पाने के लिए आपको किसी वेबसाइट पर बैंक या कार्ड की जानकारी डालनी होगी, या टैक्स, शिपिंग या प्रोसेसिंग फ़ीस भरनी होगी। फ़ीस इनाम के मुकाबले छोटी लगती है, इसलिए लोग भर देते हैं। कुछ ठग खुद को RBI का आदमी भी बताते हैं।"
+      },
+      "warning_signs": [
+        {
+          "en": "You are told you won something you never entered for.",
+          "hi": "बताया जाता है कि आपने ऐसा इनाम जीता है जिसके लिए आपने कुछ भरा ही नहीं।"
+        },
+        {
+          "en": "You must pay a tax, shipping or processing fee first.",
+          "hi": "पहले टैक्स, शिपिंग या प्रोसेसिंग फ़ीस भरनी होगी।"
+        },
+        {
+          "en": "The caller claims to be from the RBI or a foreign bank.",
+          "hi": "कॉल करने वाला खुद को RBI या विदेशी बैंक का बताता है।"
+        }
+      ],
+      "what_to_do": [
+        {
+          "en": "Remember that nobody gives free money, especially huge amounts.",
+          "hi": "याद रखें कि कोई मुफ़्त में पैसा नहीं देता, खासकर इतनी बड़ी रकम तो बिलकुल नहीं।",
+          "basis": "rbi",
+          "page": 14
+        },
+        {
+          "en": "Do not pay or share bank or card details in response to lottery calls or emails.",
+          "hi": "लॉटरी वाले कॉल या ईमेल पर कोई पैसा न भरें और बैंक या कार्ड की जानकारी न दें।",
+          "basis": "rbi",
+          "page": 14
+        },
+        {
+          "en": "RBI never opens accounts for the public, takes deposits from them, or asks for their personal or bank details.",
+          "hi": "RBI आम लोगों के खाते नहीं खोलता, उनसे जमा नहीं लेता और उनकी निजी या बैंक जानकारी नहीं मांगता।",
+          "basis": "rbi",
+          "page": 14
+        },
+        {
+          "en": "Never respond to messages promising prize money, government aid, or KYC updation to receive prize money.",
+          "hi": "इनाम की रकम, सरकारी मदद, या इनाम पाने के लिए KYC अपडेट वाले मैसेज का जवाब न दें।",
+          "basis": "rbi",
+          "page": 14
+        }
+      ],
+      "if_already_happened": [
+        {
+          "en": "Call your bank at once on the official customer care number from its website. Ask them to block your card and stop debits from your account.",
+          "hi": "तुरंत बैंक की वेबसाइट पर दिए आधिकारिक कस्टमर केयर नंबर पर फ़ोन करें। कार्ड ब्लॉक करवाएं और खाते से पैसे कटना रुकवाएं।",
+          "basis": "rbi",
+          "page": 27
+        },
+        {
+          "en": "Call 1930 or report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें।",
+          "basis": "rbi",
+          "page": 27
+        }
+      ],
+      "sources": [
+        {
+          "name": "RBI, BE(A)WARE: A Booklet on Modus Operandi of Financial Frauds (7 Mar 2022), section 12 'Lottery fraud'",
+          "printed_pages": [
+            14,
+            27
+          ],
+          "url": "https://website.rbi.org.in/documents/87730/39016390/BEAWARE07032022.pdf",
+          "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
+          "accessed": "2026-12-22",
+          "check_status": "text checked against the PDF"
+        }
+      ],
+      "evidence_note": "Matches the RBI booklet.",
+      "status": "source_checked",
+      "last_reviewed": null
+    },
+    {
+      "id": "s008",
+      "slug": "fake-job-offer",
+      "threat_ref": "A9",
+      "category": "Online job fraud",
+      "risk": "medium",
+      "targets": [
+        "digital-service-users",
+        "local-community"
+      ],
+      "channels": [
+        "websites",
+        "email",
+        "call"
+      ],
+      "title": {
+        "en": "A job offer asks you to pay money for registration, training or a laptop",
+        "hi": "नौकरी का ऑफ़र कहे कि रजिस्ट्रेशन, ट्रेनिंग या लैपटॉप के लिए पैसे भेजें"
+      },
+      "summary": {
+        "en": "Fraudsters build fake job websites that ask for your bank or card details when you register. Others pose as officials of known companies, hold a fake interview, and then ask you to transfer money for registration, a mandatory training programme or a laptop.",
+        "hi": "ठग नकली नौकरी की वेबसाइट बनाते हैं जो रजिस्ट्रेशन के समय आपके बैंक या कार्ड की जानकारी मांगती हैं। कुछ ठग जानी-मानी कंपनियों के अधिकारी बनकर नकली इंटरव्यू लेते हैं और फिर रजिस्ट्रेशन, ज़रूरी ट्रेनिंग या लैपटॉप के नाम पर पैसे भेजने को कहते हैं।"
+      },
+      "warning_signs": [
+        {
+          "en": "You are asked to pay before you start the job.",
+          "hi": "नौकरी शुरू करने से पहले आपसे पैसे मांगे जा रहे हैं।"
+        },
+        {
+          "en": "A job website asks for bank or card details at registration.",
+          "hi": "नौकरी की वेबसाइट रजिस्ट्रेशन में बैंक या कार्ड की जानकारी मांगती है।"
+        },
+        {
+          "en": "You cannot confirm who the company or the person really is.",
+          "hi": "आप पक्का नहीं कर पा रहे कि कंपनी या वह आदमी असली है या नहीं।"
+        }
+      ],
+      "what_to_do": [
+        {
+          "en": "For any job offer, first confirm the identity and contact details of the company and its representative.",
+          "hi": "किसी भी नौकरी के ऑफ़र पर सबसे पहले कंपनी और उसके प्रतिनिधि की पहचान और संपर्क जानकारी की पुष्टि करें।",
+          "basis": "rbi",
+          "page": 15
+        },
+        {
+          "en": "A genuine company never asks for money to give you a job.",
+          "hi": "असली कंपनी नौकरी देने के लिए कभी पैसे नहीं मांगती।",
+          "basis": "rbi",
+          "page": 15
+        },
+        {
+          "en": "Do not make payments on unknown job websites.",
+          "hi": "अनजान नौकरी वाली वेबसाइटों पर पैसे न भरें।",
+          "basis": "rbi",
+          "page": 15
+        }
+      ],
+      "if_already_happened": [
+        {
+          "en": "Call your bank at once on the official customer care number from its website. Ask them to block your card and stop debits from your account.",
+          "hi": "तुरंत बैंक की वेबसाइट पर दिए आधिकारिक कस्टमर केयर नंबर पर फ़ोन करें। कार्ड ब्लॉक करवाएं और खाते से पैसे कटना रुकवाएं।",
+          "basis": "rbi",
+          "page": 27
+        },
+        {
+          "en": "Call 1930 or report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें।",
+          "basis": "rbi",
+          "page": 27
+        }
+      ],
+      "sources": [
+        {
+          "name": "RBI, BE(A)WARE: A Booklet on Modus Operandi of Financial Frauds (7 Mar 2022), section 13 'Online job fraud'",
+          "printed_pages": [
+            15,
+            27
+          ],
+          "url": "https://website.rbi.org.in/documents/87730/39016390/BEAWARE07032022.pdf",
+          "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
+          "accessed": "2026-12-22",
+          "check_status": "text checked against the PDF"
+        }
+      ],
+      "evidence_note": "Matches the RBI booklet.",
+      "status": "source_checked",
+      "last_reviewed": null
+    },
+    {
+      "id": "s009",
+      "slug": "loan-advance-fee",
+      "threat_ref": "A9",
+      "category": "Fake loan offer",
+      "risk": "medium",
+      "targets": [
+        "small-merchants",
+        "digital-service-users",
+        "seniors"
+      ],
+      "channels": [
+        "SMS",
+        "email",
+        "WhatsApp",
+        "call"
+      ],
+      "title": {
+        "en": "A loan offer asks you to pay a fee in advance",
+        "hi": "लोन का ऑफ़र कहे कि पहले फ़ीस भरें"
+      },
+      "summary": {
+        "en": "A message, email or call offers a loan at very low interest, sometimes with a known lender's logo. After you contact them, they ask for processing fees, GST or advance EMI, and then disappear without giving any loan.",
+        "hi": "कोई मैसेज, ईमेल या कॉल बहुत कम ब्याज पर लोन का ऑफ़र देता है, कभी-कभी किसी जाने-माने कर्जदाता के लोगो के साथ। संपर्क करने पर वे प्रोसेसिंग फ़ीस, GST या एडवांस EMI मांगते हैं और फिर बिना लोन दिए गायब हो जाते हैं।"
+      },
+      "warning_signs": [
+        {
+          "en": "The offer came to you on its own, with very low interest and no collateral.",
+          "hi": "ऑफ़र अपने आप आया है, ब्याज बहुत कम है और कोई गारंटी नहीं मांगी जा रही।"
+        },
+        {
+          "en": "You are asked to pay a processing fee, GST or advance EMI before the loan.",
+          "hi": "लोन से पहले प्रोसेसिंग फ़ीस, GST या एडवांस EMI भरने को कहा जाता है।"
+        },
+        {
+          "en": "You are sent fake sanction letters or documents.",
+          "hi": "आपको नकली मंज़ूरी पत्र या दस्तावेज़ भेजे जाते हैं।"
+        }
+      ],
+      "what_to_do": [
+        {
+          "en": "Never pay any processing fee in advance. Banks and NBFCs deduct it from the loan amount, and never ask for it upfront.",
+          "hi": "प्रोसेसिंग फ़ीस पहले से कभी न भरें। बैंक और NBFC यह फ़ीस मंज़ूर हुए लोन में से काटते हैं, पहले नहीं मांगते।",
+          "basis": "rbi",
+          "page": 18
+        },
+        {
+          "en": "Never believe loan offers that people make on their own by phone or email.",
+          "hi": "फ़ोन या ईमेल पर लोग अपने आप जो लोन ऑफ़र करें, उन पर भरोसा न करें।",
+          "basis": "rbi",
+          "page": 19
+        },
+        {
+          "en": "Do not pay or share personal or financial details without checking that the offer is genuine through other sources.",
+          "hi": "ऑफ़र असली है या नहीं, यह दूसरे स्रोतों से जांचे बिना पैसे न भरें और निजी या वित्तीय जानकारी न दें।",
+          "basis": "rbi",
+          "page": 19
+        },
+        {
+          "en": "Never click links sent by SMS or email, or reply to promotional messages.",
+          "hi": "SMS या ईमेल से आए लिंक पर क्लिक न करें और प्रचार वाले मैसेज का जवाब न दें।",
+          "basis": "rbi",
+          "page": 19
+        }
+      ],
+      "if_already_happened": [
+        {
+          "en": "Call your bank at once on the official customer care number from its website. Ask them to block your card and stop debits from your account.",
+          "hi": "तुरंत बैंक की वेबसाइट पर दिए आधिकारिक कस्टमर केयर नंबर पर फ़ोन करें। कार्ड ब्लॉक करवाएं और खाते से पैसे कटना रुकवाएं।",
+          "basis": "rbi",
+          "page": 27
+        },
+        {
+          "en": "Call 1930 or report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें।",
+          "basis": "rbi",
+          "page": 27
+        }
+      ],
+      "sources": [
+        {
+          "name": "RBI, BE(A)WARE: A Booklet on Modus Operandi of Financial Frauds (7 Mar 2022), Part B section 1 'Fake advertisements for extending loans'; section 2 'SMS / Email / Instant Messaging / Call scams'",
+          "printed_pages": [
+            18,
+            19,
+            27
+          ],
+          "url": "https://website.rbi.org.in/documents/87730/39016390/BEAWARE07032022.pdf",
+          "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
+          "accessed": "2026-12-22",
+          "check_status": "text checked against the PDF"
+        }
+      ],
+      "evidence_note": "Matches the RBI booklet.",
+      "status": "source_checked",
+      "last_reviewed": null
+    },
+    {
+      "id": "s010",
+      "slug": "friend-impersonation-money-request",
+      "threat_ref": "A11",
+      "category": "Social media impersonation",
+      "risk": "medium",
+      "targets": [
+        "seniors",
+        "local-community",
+        "digital-service-users"
+      ],
+      "channels": [
+        "social media",
+        "WhatsApp",
+        "messaging apps"
+      ],
+      "title": {
+        "en": "A 'friend' messages you asking for urgent money",
+        "hi": "कोई 'दोस्त' मैसेज करके जल्दी पैसे मांगे"
+      },
+      "summary": {
+        "en": "Fraudsters copy a person's social media details to make a fake account. They message that person's friends and ask for money for urgent things such as medical needs. Others befriend people online, win their trust, and later use private information to blackmail them.",
+        "hi": "ठग किसी इंसान की सोशल मीडिया की जानकारी लेकर नकली अकाउंट बना लेते हैं। फिर उसके दोस्तों को मैसेज करके इलाज जैसी ज़रूरी बातों के नाम पर पैसे मांगते हैं। कुछ ठग ऑनलाइन दोस्ती करके भरोसा जीतते हैं और बाद में निजी जानकारी से ब्लैकमेल करते हैं।"
+      },
+      "warning_signs": [
+        {
+          "en": "A friend or relative suddenly asks for urgent money by message.",
+          "hi": "कोई दोस्त या रिश्तेदार अचानक मैसेज पर जल्दी पैसे मांगता है।"
+        },
+        {
+          "en": "The message comes from a new or second account of the same person.",
+          "hi": "मैसेज उसी इंसान के नए या दूसरे अकाउंट से आया है।"
+        },
+        {
+          "en": "Someone you only know online asks for money or for private details.",
+          "hi": "कोई जिसे आप सिर्फ़ ऑनलाइन जानते हैं, पैसे या निजी जानकारी मांगता है।"
+        }
+      ],
+      "what_to_do": [
+        {
+          "en": "Always check a money request from a friend or relative by a phone call or a meeting, to be sure the profile is not fake.",
+          "hi": "दोस्त या रिश्तेदार के पैसे मांगने पर फ़ोन करके या मिलकर पक्का करें कि प्रोफ़ाइल नकली नहीं है।",
+          "basis": "rbi",
+          "page": 12
+        },
+        {
+          "en": "Do not make payments to unknown people online.",
+          "hi": "ऑनलाइन अनजान लोगों को पैसे न भेजें।",
+          "basis": "rbi",
+          "page": 12
+        },
+        {
+          "en": "Do not share personal or confidential information on social media.",
+          "hi": "सोशल मीडिया पर निजी या गोपनीय जानकारी साझा न करें।",
+          "basis": "rbi",
+          "page": 12
+        }
+      ],
+      "if_already_happened": [
+        {
+          "en": "Call your bank at once on the official customer care number from its website. Ask them to block your card and stop debits from your account.",
+          "hi": "तुरंत बैंक की वेबसाइट पर दिए आधिकारिक कस्टमर केयर नंबर पर फ़ोन करें। कार्ड ब्लॉक करवाएं और खाते से पैसे कटना रुकवाएं।",
+          "basis": "rbi",
+          "page": 27
+        },
+        {
+          "en": "Call 1930 or report at cybercrime.gov.in.",
+          "hi": "1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें।",
+          "basis": "rbi",
+          "page": 27
+        }
+      ],
+      "sources": [
+        {
+          "name": "RBI, BE(A)WARE: A Booklet on Modus Operandi of Financial Frauds (7 Mar 2022), section 10 'Impersonation on social media'",
+          "printed_pages": [
+            12,
+            27
+          ],
+          "url": "https://website.rbi.org.in/documents/87730/39016390/BEAWARE07032022.pdf",
+          "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
+          "accessed": "2026-12-22",
+          "check_status": "text checked against the PDF"
+        }
+      ],
+      "evidence_note": "Matches the RBI booklet.",
+      "status": "source_checked",
       "last_reviewed": null
     }
   ]
