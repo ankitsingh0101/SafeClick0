@@ -1,6 +1,6 @@
 {
-  "_format_version": "0.2",
-  "_notes": "Entries were cross-checked against the RBI BE(A)WARE booklet text on 2026-12-22. Each step has a 'basis': 'rbi' (taken from the booklet, with page), 'safeclick' (our own tip) or another note. status 'source_checked' means checked against RBI; every entry still needs a native-Hindi review before it can become 'reviewed'. Do not add real names, numbers or account details.",
+  "_format_version": "0.3",
+  "_notes": "Entries cross-checked against the RBI BE(A)WARE booklet (2026-12-22). NPCI, CERT-In and MHA/PIB sources added 2026-12-23; those were seen in search results and official pages but not all read in full, see each source's check_status. Each step has a 'basis': 'rbi', 'safeclick' or another note. Every entry still needs a native-Hindi review before it can become 'reviewed'. Do not add real names, numbers or account details.",
   "scams": [
     {
       "id": "s001",
@@ -97,9 +97,23 @@
           "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
           "accessed": "2026-12-22",
           "check_status": "text checked against the PDF"
+        },
+        {
+          "name": "Ministry of Home Affairs via PIB, helpline 1930 (earlier 155260) and the National Cyber Crime Reporting Portal (cybercrime.gov.in)",
+          "url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1814120",
+          "accessed": "2026-12-23",
+          "supports": "1930 is the toll-free helpline for reporting financial fraud and for help lodging complaints on cybercrime.gov.in",
+          "check_status": "seen in official PIB text; open the page and confirm before release"
+        },
+        {
+          "name": "PIB backgrounder on cybersecurity: helpline 1930 helps victims report online financial fraud and, where possible, freeze fraudulent transactions",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2176146",
+          "accessed": "2026-12-23",
+          "supports": "reporting on 1930 can lead to freezing of fraudulent transactions",
+          "check_status": "seen in official PIB text; open the page and confirm before release"
         }
       ],
-      "evidence_note": "RBI's Money mules section covers the cash-withdrawal-and-hand-over method and the police-investigation risk. RBI's booklet does not describe the bank-hold or the Aadhaar-withdrawal detail; those come from a field story and news explainers. Find an I4C or bank source for account holds.",
+      "evidence_note": "RBI's Money mules section covers the cash-withdrawal-and-hand-over method and the police-investigation risk. Official MHA/PIB text confirms that the reporting system (1930, NCRP) aims to freeze fraudulent transactions. I found no official page yet that explains what happens to the account of someone who received the money, so the 'account on hold' point rests on a field story and news explainers. Next step: ask the bank branch, or look for an I4C or bank FAQ, before marking this entry reviewed.",
       "status": "partly_source_checked",
       "last_reviewed": null
     },
@@ -198,6 +212,27 @@
           "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
           "accessed": "2026-12-22",
           "check_status": "text checked against the PDF"
+        },
+        {
+          "name": "NPCI, UPI Safety Shield",
+          "url": "https://npci.org.in/what-we-do/upi/upi-safety-shield",
+          "accessed": "2026-12-23",
+          "supports": "UPI PIN is only for sending money and is not needed to receive money; enter the PIN only on the app's PIN page and never share it; scan a QR only to pay, not to receive money",
+          "check_status": "seen on NPCI's own page; open it and confirm the wording"
+        },
+        {
+          "name": "CERT-In, Cyber Security Best Practices Booklet for Senior Citizens (Oct 2025)",
+          "url": "https://www.csk.gov.in/documents/CERT-In-NCSAM-Book_2025-10-01.pdf",
+          "accessed": "2026-12-23",
+          "supports": "lists fake SMS, phishing URLs, fake banking apps and fake bank-official calls as threats to seniors; advises reporting suspicious calls to the bank and authorities, and cyber frauds at cybercrime.gov.in",
+          "check_status": "only parts seen so far; Ankit to read the full booklet and confirm. It is aimed at seniors, so it is also useful for SafeClick content design"
+        },
+        {
+          "name": "Ministry of Home Affairs via PIB, helpline 1930 (earlier 155260) and the National Cyber Crime Reporting Portal (cybercrime.gov.in)",
+          "url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1814120",
+          "accessed": "2026-12-23",
+          "supports": "1930 is the toll-free helpline for reporting financial fraud and for help lodging complaints on cybercrime.gov.in",
+          "check_status": "seen in official PIB text; open the page and confirm before release"
         }
       ],
       "evidence_note": "Steps match the RBI booklet. The family-member tip is SafeClick's own addition.",
@@ -299,6 +334,20 @@
           "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
           "accessed": "2026-12-22",
           "check_status": "text checked against the PDF"
+        },
+        {
+          "name": "CERT-In, Cyber Security Best Practices Booklet for Senior Citizens (Oct 2025)",
+          "url": "https://www.csk.gov.in/documents/CERT-In-NCSAM-Book_2025-10-01.pdf",
+          "accessed": "2026-12-23",
+          "supports": "lists fake SMS, phishing URLs, fake banking apps and fake bank-official calls as threats to seniors; advises reporting suspicious calls to the bank and authorities, and cyber frauds at cybercrime.gov.in",
+          "check_status": "only parts seen so far; Ankit to read the full booklet and confirm. It is aimed at seniors, so it is also useful for SafeClick content design"
+        },
+        {
+          "name": "Ministry of Home Affairs via PIB, helpline 1930 (earlier 155260) and the National Cyber Crime Reporting Portal (cybercrime.gov.in)",
+          "url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1814120",
+          "accessed": "2026-12-23",
+          "supports": "1930 is the toll-free helpline for reporting financial fraud and for help lodging complaints on cybercrime.gov.in",
+          "check_status": "seen in official PIB text; open the page and confirm before release"
         }
       ],
       "evidence_note": "Steps match the RBI booklet. The family-member tip is SafeClick's own addition and answers a field story from a senior.",
@@ -389,9 +438,23 @@
           "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
           "accessed": "2026-12-22",
           "check_status": "text checked against the PDF"
+        },
+        {
+          "name": "NPCI, UPI Safety Shield",
+          "url": "https://npci.org.in/what-we-do/upi/upi-safety-shield",
+          "accessed": "2026-12-23",
+          "supports": "UPI PIN is only for sending money and is not needed to receive money; enter the PIN only on the app's PIN page and never share it; scan a QR only to pay, not to receive money",
+          "check_status": "seen on NPCI's own page; open it and confirm the wording"
+        },
+        {
+          "name": "Ministry of Home Affairs via PIB, helpline 1930 (earlier 155260) and the National Cyber Crime Reporting Portal (cybercrime.gov.in)",
+          "url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1814120",
+          "accessed": "2026-12-23",
+          "supports": "1930 is the toll-free helpline for reporting financial fraud and for help lodging complaints on cybercrime.gov.in",
+          "check_status": "seen in official PIB text; open the page and confirm before release"
         }
       ],
-      "evidence_note": "Matches the RBI booklet.",
+      "evidence_note": "Matches RBI and NPCI. One finance-company article says NPCI stopped person-to-person collect requests in October 2025. That is NOT verified, so check NPCI's site. If it is true, the scam may now appear in other forms, but the rule 'you never need a PIN or QR to receive money' stays valid.",
       "status": "source_checked",
       "last_reviewed": null
     },
@@ -477,6 +540,13 @@
           "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
           "accessed": "2026-12-22",
           "check_status": "text checked against the PDF"
+        },
+        {
+          "name": "Ministry of Home Affairs via PIB, helpline 1930 (earlier 155260) and the National Cyber Crime Reporting Portal (cybercrime.gov.in)",
+          "url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1814120",
+          "accessed": "2026-12-23",
+          "supports": "1930 is the toll-free helpline for reporting financial fraud and for help lodging complaints on cybercrime.gov.in",
+          "check_status": "seen in official PIB text; open the page and confirm before release"
         }
       ],
       "evidence_note": "Matches the RBI booklet.",
@@ -572,6 +642,13 @@
           "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
           "accessed": "2026-12-22",
           "check_status": "text checked against the PDF"
+        },
+        {
+          "name": "Ministry of Home Affairs via PIB, helpline 1930 (earlier 155260) and the National Cyber Crime Reporting Portal (cybercrime.gov.in)",
+          "url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1814120",
+          "accessed": "2026-12-23",
+          "supports": "1930 is the toll-free helpline for reporting financial fraud and for help lodging complaints on cybercrime.gov.in",
+          "check_status": "seen in official PIB text; open the page and confirm before release"
         }
       ],
       "evidence_note": "Matches the RBI booklet.",
@@ -667,6 +744,13 @@
           "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
           "accessed": "2026-12-22",
           "check_status": "text checked against the PDF"
+        },
+        {
+          "name": "Ministry of Home Affairs via PIB, helpline 1930 (earlier 155260) and the National Cyber Crime Reporting Portal (cybercrime.gov.in)",
+          "url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1814120",
+          "accessed": "2026-12-23",
+          "supports": "1930 is the toll-free helpline for reporting financial fraud and for help lodging complaints on cybercrime.gov.in",
+          "check_status": "seen in official PIB text; open the page and confirm before release"
         }
       ],
       "evidence_note": "Matches the RBI booklet.",
@@ -755,6 +839,13 @@
           "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
           "accessed": "2026-12-22",
           "check_status": "text checked against the PDF"
+        },
+        {
+          "name": "Ministry of Home Affairs via PIB, helpline 1930 (earlier 155260) and the National Cyber Crime Reporting Portal (cybercrime.gov.in)",
+          "url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1814120",
+          "accessed": "2026-12-23",
+          "supports": "1930 is the toll-free helpline for reporting financial fraud and for help lodging complaints on cybercrime.gov.in",
+          "check_status": "seen in official PIB text; open the page and confirm before release"
         }
       ],
       "evidence_note": "Matches the RBI booklet.",
@@ -852,6 +943,13 @@
           "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
           "accessed": "2026-12-22",
           "check_status": "text checked against the PDF"
+        },
+        {
+          "name": "Ministry of Home Affairs via PIB, helpline 1930 (earlier 155260) and the National Cyber Crime Reporting Portal (cybercrime.gov.in)",
+          "url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1814120",
+          "accessed": "2026-12-23",
+          "supports": "1930 is the toll-free helpline for reporting financial fraud and for help lodging complaints on cybercrime.gov.in",
+          "check_status": "seen in official PIB text; open the page and confirm before release"
         }
       ],
       "evidence_note": "Matches the RBI booklet.",
@@ -941,6 +1039,13 @@
           "press_release": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=53372",
           "accessed": "2026-12-22",
           "check_status": "text checked against the PDF"
+        },
+        {
+          "name": "Ministry of Home Affairs via PIB, helpline 1930 (earlier 155260) and the National Cyber Crime Reporting Portal (cybercrime.gov.in)",
+          "url": "https://pib.gov.in/Pressreleaseshare.aspx?PRID=1814120",
+          "accessed": "2026-12-23",
+          "supports": "1930 is the toll-free helpline for reporting financial fraud and for help lodging complaints on cybercrime.gov.in",
+          "check_status": "seen in official PIB text; open the page and confirm before release"
         }
       ],
       "evidence_note": "Matches the RBI booklet.",
