@@ -4,7 +4,7 @@ import { fileURLToPath, URL } from 'node:url';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/SafeClick0/'
+  base: '/SafeClick0/',
   plugins: [react()],
   resolve: {
     alias: {
