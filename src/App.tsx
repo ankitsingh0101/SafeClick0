@@ -14,7 +14,7 @@ function App() {
   return (
     <AppProvider>
       <ToastProvider>
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <Routes>
             <Route element={<Layout />}>
               <Route path="/" element={<OverviewPage />} />
@@ -24,6 +24,7 @@ function App() {
               <Route path="/community" element={<CommunityImpactPage />} />
               <Route path="/community-events" element={<CommunityEventsPage />} />
               <Route path="/settings" element={<SettingsPage />} />
+              <Route path="*" element={<OverviewPage />} />
             </Route>
           </Routes>
         </BrowserRouter>
